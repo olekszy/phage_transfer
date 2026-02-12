@@ -1,0 +1,75 @@
+library_id	subject	compartment	sample_index	file	read_pairs	total_bases
+108S_S10	108	serum	10.0	108S_S10_R1_HRremoved_raw.fastq.gz	1696571	248486122
+108_S9	108	intestine	9.0	108_S9_R1_HRremoved_raw.fastq.gz	1782799	259883052
+113S_S12	113	serum	12.0	113S_S12_R1_HRremoved_raw.fastq.gz	533927	78774444
+113_S11	113	intestine	11.0	113_S11_R1_HRremoved_raw.fastq.gz	7526937	1059156372
+123S_S14	123	serum	14.0	123S_S14_R1_HRremoved_raw.fastq.gz	494337	72439856
+123_S13	123	intestine	13.0	123_S13_R1_HRremoved_raw.fastq.gz	2374715	330703043
+124S_S16	124	serum	16.0	124S_S16_R1_HRremoved_raw.fastq.gz	549590	80161720
+124_S15	124	intestine	15.0	124_S15_R1_HRremoved_raw.fastq.gz	3161123	451874491
+130S_S18	130	serum	18.0	130S_S18_R1_HRremoved_raw.fastq.gz	488849	72495069
+130_S17	130	intestine	17.0	130_S17_R1_HRremoved_raw.fastq.gz	3345856	488695132
+131S_S20	131	serum	20.0	131S_S20_R1_HRremoved_raw.fastq.gz	560149	81070808
+131_S19	131	intestine	19.0	131_S19_R1_HRremoved_raw.fastq.gz	541955	79545752
+132S_S22	132	serum	22.0	132S_S22_R1_HRremoved_raw.fastq.gz	843704	121105885
+132_S21	132	intestine	21.0	132_S21_R1_HRremoved_raw.fastq.gz	4794627	688633023
+134S_S24	134	serum	24.0	134S_S24_R1_HRremoved_raw.fastq.gz	535120	78935765
+134_S23	134	intestine	23.0	134_S23_R1_HRremoved_raw.fastq.gz	7554142	1064732623
+135S_S26	135	serum	26.0	135S_S26_R1_HRremoved_raw.fastq.gz	473476	69553903
+135_S25	135	intestine	25.0	135_S25_R1_HRremoved_raw.fastq.gz	7064416	1011208731
+136S_S28	136	serum	28.0	136S_S28_R1_HRremoved_raw.fastq.gz	721343	103697436
+136_S27	136	intestine	27.0	136_S27_R1_HRremoved_raw.fastq.gz	679491	99140735
+140S_S30	140	serum	30.0	140S_S30_R1_HRremoved_raw.fastq.gz	2828980	412580503
+140_S29	140	intestine	29.0	140_S29_R1_HRremoved_raw.fastq.gz	5424470	792067554
+141S_S32	141	serum	32.0	141S_S32_R1_HRremoved_raw.fastq.gz	805643	116185833
+141_S31	141	intestine	31.0	141_S31_R1_HRremoved_raw.fastq.gz	4335759	606024175
+150S_S34	150	serum	34.0	150S_S34_R1_HRremoved_raw.fastq.gz	1325839	190650196
+150_S33	150	intestine	33.0	150_S33_R1_HRremoved_raw.fastq.gz	1740531	249578715
+152S_S36	152	serum	36.0	152S_S36_R1_HRremoved_raw.fastq.gz	376013	54360422
+152_S35	152	intestine	35.0	152_S35_R1_HRremoved_raw.fastq.gz	4178288	591297053
+164S_S38	164	serum	38.0	164S_S38_R1_HRremoved_raw.fastq.gz	632042	89613846
+164_S37	164	intestine	37.0	164_S37_R1_HRremoved_raw.fastq.gz	2262803	319515033
+165S_S40	165	serum	40.0	165S_S40_R1_HRremoved_raw.fastq.gz	1052424	151827347
+165_S39	165	intestine	39.0	165_S39_R1_HRremoved_raw.fastq.gz	3509327	504505120
+169S_S42	169	serum	42.0	169S_S42_R1_HRremoved_raw.fastq.gz	919555	132133500
+169_S41	169	intestine	41.0	169_S41_R1_HRremoved_raw.fastq.gz	7025889	978521604
+170S_S44	170	serum	44.0	170S_S44_R1_HRremoved_raw.fastq.gz	428338	62265720
+170_S43	170	intestine	43.0	170_S43_R1_HRremoved_raw.fastq.gz	419226	60868410
+181S_S46	181	serum	46.0	181S_S46_R1_HRremoved_raw.fastq.gz	671367	94702457
+181_S45	181	intestine	45.0	181_S45_R1_HRremoved_raw.fastq.gz	6578266	917505698
+184S_S48	184	serum	48.0	184S_S48_R1_HRremoved_raw.fastq.gz	1841415	264469748
+184_S47	184	intestine	47.0	184_S47_R1_HRremoved_raw.fastq.gz	2760140	394135632
+185S_S50	185	serum	50.0	185S_S50_R1_HRremoved_raw.fastq.gz	411797	60872321
+185_S49	185	intestine	49.0	185_S49_R1_HRremoved_raw.fastq.gz	5018052	717474996
+188S_S52	188	serum	52.0	188S_S52_R1_HRremoved_raw.fastq.gz	322162	46832739
+188_S51	188	intestine	51.0	188_S51_R1_HRremoved_raw.fastq.gz	3421198	482959314
+193S_S54	193	serum	54.0	193S_S54_R1_HRremoved_raw.fastq.gz	349021	51254207
+193_S53	193	intestine	53.0	193_S53_R1_HRremoved_raw.fastq.gz	5232979	741679990
+205S_S56	205	serum	56.0	205S_S56_R1_HRremoved_raw.fastq.gz	2152809	304878733
+205_S55	205	intestine	55.0	205_S55_R1_HRremoved_raw.fastq.gz	4842078	693016607
+207S_S58	207	serum	58.0	207S_S58_R1_HRremoved_raw.fastq.gz	614595	89625161
+207_S57	207	intestine	57.0	207_S57_R1_HRremoved_raw.fastq.gz	5577632	790833731
+20S_S7_L001	20	serum	7.0	20S_S7_L001_R1_HRremoved_raw.fastq.gz	25111	6024071
+20_S19_L001	20	intestine	19.0	20_S19_L001_R1_HRremoved_raw.fastq.gz	165600	26993221
+217S_S60	217	serum	60.0	217S_S60_R1_HRremoved_raw.fastq.gz	1009061	146561591
+217_S59	217	intestine	59.0	217_S59_R1_HRremoved_raw.fastq.gz	5832954	820042988
+51plus	51	intestine		51plus_R1_HRremoved_raw.fastq.gz	1472193	197124525
+65plus	65	intestine		65plus_R1_HRremoved_raw.fastq.gz	1384989	179811909
+66plus	66	intestine		66plus_R1_HRremoved_raw.fastq.gz	3375155	422901981
+68S_S22_L001	68	serum	22.0	68S_S22_L001_R1_HRremoved_raw.fastq.gz	160024	27986043
+68_S6_L001	68	intestine	6.0	68_S6_L001_R1_HRremoved_raw.fastq.gz	76777	17593592
+70plus	70	intestine		70plus_R1_HRremoved_raw.fastq.gz	1759242	239813898
+72S_S15_L001	72	serum	15.0	72S_S15_L001_R1_HRremoved_raw.fastq.gz	46665	11351024
+72_S9_L001	72	intestine	9.0	72_S9_L001_R1_HRremoved_raw.fastq.gz	33300	8025287
+87S_S2	87	serum	2.0	87S_S2_R1_HRremoved_raw.fastq.gz	469414	69104622
+87_S1	87	intestine	1.0	87_S1_R1_HRremoved_raw.fastq.gz	3736380	535476267
+96S_S4	96	serum	4.0	96S_S4_R1_HRremoved_raw.fastq.gz	371895	54134189
+96_S3	96	intestine	3.0	96_S3_R1_HRremoved_raw.fastq.gz	2929950	413347256
+97S_S6	97	serum	6.0	97S_S6_R1_HRremoved_raw.fastq.gz	400009	59045723
+97_S5	97	intestine	5.0	97_S5_R1_HRremoved_raw.fastq.gz	6472532	928598293
+98S_S8	98	serum	8.0	98S_S8_R1_HRremoved_raw.fastq.gz	1510519	216539619
+98_S7	98	intestine	7.0	98_S7_R1_HRremoved_raw.fastq.gz	1381316	200433542
+S51_plus	51	serum		S51_plus_R1_HRremoved_raw.fastq.gz	1153267	145581478
+S65plus	65	serum		S65plus_R1_HRremoved_raw.fastq.gz	352081	50741836
+S66_plus	66	serum		S66_plus_R1_HRremoved_raw.fastq.gz	1089479	148176057
+S70plus	70	serum		S70plus_R1_HRremoved_raw.fastq.gz	1460434	197465685
