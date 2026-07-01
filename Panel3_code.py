@@ -1,4 +1,15 @@
+"""
+Publication-Quality Multipanel Figure Generator for Metagenomic/Phage Analysis
+===============================================================================
+Layout: A-B (top row), C (middle row), D (bottom row with 3 subpanels)
+Style: Nature journal standards with consistent Arial fonts at 8-10pt
 
+FINAL VERSION WITH PANEL C TICKS:
+- Panel A: Shows N counts for each set (Intestine, Serum, IgG-reactivity)
+- Panel B: Smaller dots (size**3)*2, density=30, colorbar moved right
+- Panel C: X and Y tick labels shown
+- Panel D: Lowered position for better balance
+"""
 
 import numpy as np
 import pandas as pd
@@ -626,11 +637,51 @@ def create_multipanel_figure(
     panel_b_bandwidth=0.15
 ):
     """
+    Create the complete multipanel figure with proper layout and styling.
+
     FINAL VERSION:
     - Panel A: Shows N counts for Intestine, Serum, IgG-reactivity
     - Panel B: Smaller dots (size**3)*2, density=30, colorbar moved right
     - Panel C: X and Y tick labels shown
     - Panel D: Lowered position for better balance
+
+    Layout:
+    ┌──────────┬──────────┐
+    │    A     │    B     │  (height: 3.5 units)
+    ├──────────┴──────────┤
+    │         C           │  (height: 4.0 units)
+    ├─────────────────────┤
+    │         D           │  (height: 2.8 units)
+    │   (3 subpanels)     │
+    └─────────────────────┘
+
+    Parameters:
+    -----------
+    heatmap_df_tmm : pd.DataFrame
+        Data for Venn diagram (Panel A)
+    feat_protein_groups : pd.DataFrame
+        Feature table for scatter plot (Panel B)
+    g1, mat1, g2, mat2 : seaborn.ClusterGrid, pd.DataFrame
+        Pre-computed clustermaps and data for heatmap (Panel C)
+    merged_all_scan_names : pd.DataFrame
+        Count data for translocation analysis (Panel D)
+    phagescan_data_with_info : pd.DataFrame
+        IgG-reactivity data (Panel D)
+    category_cols : list
+        Three category columns for Panel D
+    output_file : str
+        Output filename
+    dpi : int
+        Resolution for output
+    panel_b_density_percentile : float
+        KDE density percentile for Panel B (default: 30)
+    panel_b_bandwidth : float
+        KDE bandwidth for Panel B (default: 0.15)
+
+    Returns:
+    --------
+    fig : matplotlib.figure.Figure
+        The complete figure object
     """
     print("\n" + "="*60)
     print("Creating Publication-Quality Multipanel Figure")

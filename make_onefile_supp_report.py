@@ -8,6 +8,15 @@ Generate a single multi-page PDF supplementary QC report:
 3) Depth vs translocated vOTUs scatter
 4) Summary statistics table
 
+Key fix vs your current PDF:
+- DOES NOT print the OUTDIR (absolute path) inside the PDF.
+
+Inputs expected in OUTDIR (filenames can be overridden by args):
+- depth_by_subject_and_compartment.tsv
+- paired_subject_depth_vs_translocated_votus.tsv
+- parsing_report.txt (optional but recommended)
+- n_report.txt (optional but recommended)
+- supp_table_sequencing_depth_post_host_depletion.tsv (optional; used for row count)
 """
 
 import argparse

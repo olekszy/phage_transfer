@@ -1,29 +1,24 @@
-## Repository for "Phageome transfer from gut to circulation and its regulation by human immunity" manuscript
+# phage_transfer
 
-### Figure / analysis code
-- `Panel_1_code.R` — R script used to generate **Figure Panel 1** (main plotting + exports).
-- `Panel2_code.py` — Python script to generate **Figure Panel 2 (A–C)** (publication-style multi-panel figure).
-- `Panel3_code.py` — Python script to generate **Figure Panel 3** (publication-quality multipanel figure).
-- `panel4_code.py` — Python script to generate **Figure Panel 4 (A–D)** (network/statistics + panel exports).
-- `wilcoxon_code.py` — Computes paired **Wilcoxon tests + FDR correction** for translocated vs non-translocated comparisons and outputs summary tables.
-- `make_onefile_supp_report.py` — Helper script to bundle/merge supplementary outputs into a single consolidated report/package.
+Scripts for the manuscript "Phageome transfer from gut to circulation and its regulation by human immunity".
 
-### Manuscript supplement tables
-- `Supplementary table 1.tsv` — Supplementary Table 1 (supporting dataset used in downstream analyses/figures).
-- `Supplementary table 2.csv` — Supplementary Table 2 (supporting dataset used in downstream analyses/figures).
-- `Supplementary Table 3_revised_effectsizes...` — Supplementary Table 3 (revised effect sizes / statistics summary).
-- `Supplementary_Table_4_WGA_bias_length_...` — Supplementary Table 4 (WGA bias vs sequence-length analysis outputs).
-- `Supplementary_Table_5_pairing_permutatio...` — Supplementary Table 5 (pairing/permutation control analysis outputs).
-- `Supplementary_Table_6_phagescan_sensiti...` — Supplementary Table 6 (PhageScan sensitivity / QC summary).
-- `supp_table_sequencing_depth_post_host_...` — Sequencing depth / host-filtering summary table used for QC/covariates.
+This repository is intentionally limited to reproducibility scripts. Manuscript submission files, cover letters, response documents, figures, generated outputs, supplementary tables, raw data, and intermediate analysis exports are not stored here.
 
-### PhageScan blocking assay exports
-- `phagescan_blocking_genus.xlsx` — Blocking assay results aggregated at **genus** level.
-- `phagescan_blocking_phage_host.xlsx` — Blocking assay results aggregated by **phage–host** grouping.
-- `phagescan_blocking_protein_group.xlsx` — Blocking assay results aggregated by **protein group**.
+## Contents
 
-### Phylogeny
-- `vOTU_reps.fasttree.nwk` — **FastTree** Newick tree of representative vOTUs (used for phylogenetic context/visualization).
+- `Panel_1_code.R` - builds the taxonomy/host panel.
+- `Panel2_code.py` - builds the protein-level translocation panel.
+- `Panel3_code.py` - builds the PhageScan/immunogenicity panel.
+- `panel4_code.py` - builds the network/statistics panel.
+- `wilcoxon_code.py` - computes paired Wilcoxon tests and FDR-corrected summary tables.
+- `make_onefile_supp_report.py` - creates the supplementary sequencing-depth QC report from local TSV/TXT outputs.
+- `figure_revision_scripts/Figure4_Panel_1x3_v6.R` - isolated Figure 4 font/layout revision script.
+- `figure_revision_scripts/Figure5_vertical_panel_generator_from_notebook_cell191.py` - isolated Figure 5 font/layout revision script.
 
-### Documentation
-- `README.md` — Project overview and usage notes.
+## Data
+
+The scripts expect local analysis inputs produced by the project workflow. Those inputs are not committed to this repository. Before running a script on a different machine, update the input and output paths defined near the top of each script.
+
+## Output Policy
+
+Generated figures, PDFs, tables, spreadsheets, and manuscript packages should be written to local working directories and kept out of this repository.

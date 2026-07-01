@@ -2,8 +2,16 @@
 # ============================================================
 # A/B/C Publication-style figure panel
 # Layout: A (top, full width) ; B (bottom-left) ; C (bottom-right)
-
-#===========================================================
+#
+# Implements your requested tweaks:
+# - Unified fonts across panels
+# - High-res outputs (PNG/TIFF + high-DPI PDF)
+# - Panel A: legend outside right; "Non-translocated" -> "Only gut presence"
+# - Panel B: NO title; bigger fonts; legends BELOW heatmap; x-label "Phage family"
+#           + "COG category" label is HORIZONTAL (no overlap)
+# - Panel C: y-axis label -> "Contigs count"
+# - Panel letters (A/B/C) OUTSIDE panels (added only at final assembly stage)
+# ============================================================
 
 import numpy as np
 import pandas as pd
@@ -659,7 +667,8 @@ def render_panel_C(defense_csv, transcytosed_integrated_egg, out_png="panel_C.pn
 
 # ============================================================
 # FINAL ASSEMBLY: A top; B bottom-left; C bottom-right
-
+# Letters OUTSIDE (so they never drift into the middle)
+# ============================================================
 
 def assemble_ABC_panel(panelA_png, panelB_png, panelC_png,
                        out_prefix="Figure_Panel_A_B_C_publishable",
@@ -702,6 +711,16 @@ def assemble_ABC_panel(panelA_png, panelB_png, panelC_png,
 # EXECUTION
 # ============================================================
 if __name__ == "__main__":
+    # EXPECTED INPUTS IN YOUR SESSION:
+    # - merged_all_scan_names (DataFrame)
+    # - transcytosed_integrated_egg (DataFrame)
+    # - defense_csv (DataFrame)
+    #
+    # If you load from files, do it here (example):
+    # merged_all_scan_names = pd.read_csv("merged_all_scan_names.tsv", sep="\t")
+    # transcytosed_integrated_egg = pd.read_csv("transcytosed_integrated_egg.tsv", sep="\t")
+    # defense_csv = pd.read_csv("defense.csv")
+
     panelA = render_panel_A(merged_all_scan_names, out_png="panel_A.png", dpi=700)
     panelB = render_panel_B(transcytosed_integrated_egg, out_png="panel_B.png", dpi=700)
     panelC = render_panel_C(defense_csv, transcytosed_integrated_egg, out_png="panel_C.png", dpi=700)
