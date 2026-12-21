@@ -262,6 +262,66 @@
       "bytes": 5107
     },
     {
+      "path": "Spectrum02548-26_analysis/approved_figures/shared_inputs/candidate_background_representation.tsv",
+      "sha256": "1e647bb8201d03d75b500919a1c8cb37e58d1d358be8308e53a02a797b80399b",
+      "bytes": 22920
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/shared_inputs/corrected_codetected_ids.txt",
+      "sha256": "fbab2099ff9315fc6f30aa30f166dab6e9e8077d517f4a0222d8023e394a7a5d",
+      "bytes": 21850
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/shared_inputs/figure_translocation_panel.edges_unknown_known.tsv",
+      "sha256": "24170a6577394a4b80cab0e5170453641858b2975135eda900e5fd7382532772",
+      "bytes": 100469
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/shared_inputs/figure_translocation_panel.family_summary.tsv",
+      "sha256": "4ca749ff04daeefc42390f27ed1f6f3ddaf99d2cac7ba842d8848315509a1c56",
+      "bytes": 161
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/shared_inputs/original_codetected_ids.txt",
+      "sha256": "394083ddb2530ee51f20d83d340b7857f784eafcd8e27cab17a5c9b2507265eb",
+      "bytes": 56535
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/shared_inputs/original_network_taxonomy.tsv",
+      "sha256": "3234bf8d5ef36102eb2ad026ac09cc19a2100f110e22d9a8f4d7e703684a78b9",
+      "bytes": 966546
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/shared_inputs/peptide_groups.tsv",
+      "sha256": "43de2154df6471e2ad1599955f580e9828ed304e295d74720d00c25da430fc61",
+      "bytes": 270878
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/shared_inputs/peptide_metadata.tsv",
+      "sha256": "f3c810c6259cc3ea3be766b4d963d28776c66b4aad2d7a23530c39d33ee8262f",
+      "bytes": 674799
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/shared_inputs/previous_D_all_observations.tsv",
+      "sha256": "cca4dc73eb28bb7ca4a31518d5446ddd459a0da120e1f42554bfc8eaac6b4cb4",
+      "bytes": 139750
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/shared_inputs/previous_D_model_statistics.tsv",
+      "sha256": "cf55e71a442ee184787e6397e559e478d0493f1e290b19025ab7184af0a10b66",
+      "bytes": 804
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/shared_inputs/previous_corrected_table_hashes.json",
+      "sha256": "3ff7d73a09eaee5eb8675563901185e8bf07a7507588545e54c5ad369a2e5ced",
+      "bytes": 2324
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/shared_inputs/transcytosed_integrated_egg.tsv",
+      "sha256": "a515d2bb558d12cb814cc382af5ca74fc88a4c3f8aaf5b45be38367eaaf41a88",
+      "bytes": 5070728
+    },
+    {
       "path": "Spectrum02548-26_analysis/inputs/cleaned_vOTU_reps_genes_CDS_amr.txt",
       "sha256": "d9d36ba9ab0af73911392c28f9d1f5a0f3f7917e87a255376c86bd2f3c2d387c",
       "bytes": 25773
@@ -690,6 +750,11 @@
       "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_files/provenance/previous_analysis_provenance.json",
       "sha256": "13028a1ee148387940a546076f6f993587f4d21998c3f49c0afb063871556d19",
       "bytes": 3800
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_files/provenance/requirements.hashed.lock",
+      "sha256": "953db94a29861eec5d71031b6d3ce33f8d265bb5615b6d4df83958da4422c6d4",
+      "bytes": 2096
     },
     {
       "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_files/reference/phagescan_277014.faa",
@@ -1787,6 +1852,6 @@
       "bytes": 7372792
     }
   ],
-  "files_count": 357,
-  "unique_objects": 251
+  "files_count": 369,
+  "unique_objects": 258
 }
