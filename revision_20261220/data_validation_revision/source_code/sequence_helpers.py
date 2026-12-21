@@ -32,8 +32,8 @@ OKABE_ITO = {
 }
 
 GROUP_COLORS = {
-    "Intestines only": OKABE_ITO["blue"],
-    "Transcytosed":    OKABE_ITO["orange"],
+    "Mucosa only": OKABE_ITO["blue"],
+    "Within-person co-detected":    OKABE_ITO["orange"],
 }
 
 def set_nature_style():
@@ -568,6 +568,17 @@ def plot_panel_A_network(ax, G_plot, pos_plot, label_top_known: int = 10):
     - No title
     """
     ax.set_axis_off()
+    if G_plot.number_of_edges() == 0:
+        ax.text(.5, .64, "No qualifying associations", ha="center", va="center",
+                transform=ax.transAxes, fontsize=13, fontweight="bold")
+        ax.text(.5, .43,
+                "105,768 eligible unknown–known pairs\n"
+                "BH adjustment across the complete test family\n"
+                "Minimum q = 0.121\n\n"
+                "Criteria: q ≤ 0.05; φ ≥ 0.25; overlap ≥ 3 participants",
+                ha="center", va="center", transform=ax.transAxes, fontsize=10,
+                linespacing=1.6)
+        return
 
     nodes = list(G_plot.nodes())
     node_types = [G_plot.nodes[n].get("node_type", "Known") for n in nodes]
@@ -632,10 +643,10 @@ def plot_panel_B_cpg_resid_length(
     y = df["cpg_resid"].to_numpy(dtype=float)
     trans = df["translocated"].astype(bool).to_numpy()
 
-    ax.scatter(x[~trans], y[~trans], s=10, c=GROUP_COLORS["Intestines only"], alpha=0.30, linewidths=0,
-               label="Intestines only")
-    ax.scatter(x[trans], y[trans], s=10, c=GROUP_COLORS["Transcytosed"], alpha=0.50, linewidths=0,
-               label="Transcytosed")
+    ax.scatter(x[~trans], y[~trans], s=10, c=GROUP_COLORS["Mucosa only"], alpha=0.30, linewidths=0,
+               label="Mucosa only")
+    ax.scatter(x[trans], y[trans], s=10, c=GROUP_COLORS["Within-person co-detected"], alpha=0.50, linewidths=0,
+               label="Within-person co-detected")
 
     ax.axhline(0.0, color=OKABE_ITO["grey"], lw=0.9, alpha=0.7)
 
@@ -700,7 +711,7 @@ def plot_panel_C_boxgrid(fig, subspec, df_features: pd.DataFrame, stats_df: pd.D
     ]
 
     g = df_features["translocated"].astype(bool).to_numpy()
-    labels = ["Intestines\nonly", "Transcytosed"]
+    labels = ["Mucosa\nonly", "Co-detected"]
 
     for ax, (col, title) in zip(axes, metrics):
         y0 = pd.to_numeric(df_features.loc[~g, col], errors="coerce").dropna().to_numpy()
@@ -709,8 +720,8 @@ def plot_panel_C_boxgrid(fig, subspec, df_features: pd.DataFrame, stats_df: pd.D
         x0 = 0 + rng.normal(0, 0.06, size=len(y0))
         x1 = 1 + rng.normal(0, 0.06, size=len(y1))
 
-        ax.scatter(x0, y0, s=18, alpha=0.25, c=GROUP_COLORS["Intestines only"], edgecolors="none")
-        ax.scatter(x1, y1, s=18, alpha=0.25, c=GROUP_COLORS["Transcytosed"], edgecolors="none")
+        ax.scatter(x0, y0, s=18, alpha=0.25, c=GROUP_COLORS["Mucosa only"], edgecolors="none")
+        ax.scatter(x1, y1, s=18, alpha=0.25, c=GROUP_COLORS["Within-person co-detected"], edgecolors="none")
 
         bp = ax.boxplot([y0, y1],
                         positions=[0, 1],
@@ -722,18 +733,14 @@ def plot_panel_C_boxgrid(fig, subspec, df_features: pd.DataFrame, stats_df: pd.D
                         whiskerprops=dict(linewidth=1.2, color="black"),
                         capprops=dict(linewidth=1.2, color="black"))
 
-        bp["boxes"][0].set_facecolor(GROUP_COLORS["Intestines only"]); bp["boxes"][0].set_alpha(0.85)
-        bp["boxes"][1].set_facecolor(GROUP_COLORS["Transcytosed"]);    bp["boxes"][1].set_alpha(0.85)
+        bp["boxes"][0].set_facecolor(GROUP_COLORS["Mucosa only"]); bp["boxes"][0].set_alpha(0.85)
+        bp["boxes"][1].set_facecolor(GROUP_COLORS["Within-person co-detected"]);    bp["boxes"][1].set_alpha(0.85)
 
         ax.set_xticks([0, 1])
         ax.set_xticklabels(labels)
         ax.set_title(title, loc="center")
 
-        stat_txt = _get_stat_line(stats_df, col)
-        ax.text(0.99, 0.50, stat_txt,
-                transform=ax.transAxes,
-                ha="right", va="center",
-                rotation=90, fontsize=9)
+        # Significance annotation omitted; this review preserves descriptive distributions.
 
         ax.spines["top"].set_visible(False)
         ax.spines["right"].set_visible(False)
@@ -754,15 +761,18 @@ def plot_panel_D_family_bar(ax, family_df: pd.DataFrame):
     ax.set_yticks(y)
     ax.set_yticklabels(wrap_labels(df["family"].tolist(), width=28))
     ax.invert_yaxis()
-    ax.set_xlabel("# unique unknown partners (q ≤ 0.05)")
+    ax.set_xlabel("Number of qualifying unknown partners")
 
     ax.grid(True, axis="x", alpha=0.15, linewidth=0.6)
     ax.spines["top"].set_visible(False)
     ax.spines["right"].set_visible(False)
 
-    xmax = float(np.max(vals)) if len(vals) else 1.0
+    xmax = max(float(np.max(vals)), 1.0) if len(vals) else 1.0
+    if not np.any(vals):
+        ax.set_xlim(0, 1)
+        ax.set_xticks([0, 1])
     for i, (v, e) in enumerate(zip(vals, edges)):
-        ax.text(v + 0.02 * xmax + 0.5, i, f"edges={e}", va="center", fontsize=9)
+        ax.text(v + 0.02 * xmax, i, f"edges={e}", va="center", fontsize=9)
 
 
 # ============================================================

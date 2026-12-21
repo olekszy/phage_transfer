@@ -25,6 +25,7 @@ from sklearn.neighbors import KernelDensity
 import re
 import os
 import warnings
+import textwrap
 warnings.filterwarnings('ignore')
 
 
@@ -103,8 +104,8 @@ def create_panel_A(df, ax, col_intestine="original_intestine",
     v = venn3(
         subsets=(set_I, set_P, set_S), 
         set_labels=(
-            f"Intestine (n={n_intestine})", 
-            f"IgG-reactivity \n (n={n_igg})", 
+            f"Mucosa (n={n_intestine})", 
+            f"Phage-specific\nIgG reactivity\n(n={n_igg})",
             f"Serum (n={n_serum})"
         ), 
         ax=ax
@@ -143,6 +144,8 @@ def create_panel_A(df, ax, col_intestine="original_intestine",
     for text in v.subset_labels:
         if text:
             text.set_fontsize(8)
+            if text.get_text() == "0":
+                text.set_visible(False)
 
     ax.set_aspect('equal')
     return ax
@@ -232,7 +235,7 @@ def create_panel_B(feat, ax, x="mean_intestine", y="mean_serum",
             ax.text(
                 row[x],
                 row[y],
-                str(row[label]),
+                textwrap.fill(str(row[label]), width=23),
                 fontsize=7,
                 ha="center",
                 va="center",
@@ -240,24 +243,26 @@ def create_panel_B(feat, ax, x="mean_intestine", y="mean_serum",
             )
         )
 
+    ax.set_xlim(-.5, 4.5)
+    ax.set_ylim(-.15, 1.65)
     # Strong repel for better readability
     if len(texts) > 0:
         adjust_text(
             texts,
             ax=ax,
             arrowprops=dict(arrowstyle="-", lw=0.4, alpha=0.5),
-            expand_points=(2.5, 2.5),
-            expand_text=(2.5, 2.5),
-            force_points=(2.5, 2.5),
-            force_text=(2.5, 2.5),
-            only_move={'points':'xy', 'text':'xy'}
+            only_move={'text':'xy', 'static':'xy', 'explode':'xy', 'pull':'xy'},
+            expand=(1.16, 1.35),
+            force_text=(0.8, 1.0),
+            force_static=(0.6, 0.8),
+            iter_lim=2000
         )
 
     # ----------------------------------------------------------
     # 5) Axis formatting
     # ----------------------------------------------------------
-    ax.set_xlabel("Mean intestine abundance", fontsize=9)
-    ax.set_ylabel("Mean serum abundance          ", fontsize=9)
+    ax.set_xlabel(r"Mean $\log_{10}$(1 + mucosa CPM)", fontsize=9)
+    ax.set_ylabel(r"Mean $\log_{10}$(1 + serum CPM)", fontsize=9)
     ax.grid(alpha=0.2, linestyle=":", linewidth=0.5, zorder=1)
 
     return scatter
@@ -371,6 +376,9 @@ def create_panel_C(g1, mat1, g2, mat2, fig, gs_position, cmap='vlag'):
     ax2.yaxis.set_label_position('right')
     ax2.yaxis.set_ticks_position('right')
 
+    # Display spelling only; original category identifiers and matrix values are preserved.
+    ax2.set_yticks(ax2.get_yticks(), labels=[t.get_text().replace('Basepalte', 'Baseplate').replace('_', ' ') for t in ax2.get_yticklabels()])
+
     # Configure tick labels
     for ax in (ax1, ax2):
         ax.tick_params(axis='x', labelrotation=45, labelsize=7)
@@ -422,7 +430,7 @@ def create_panel_C(g1, mat1, g2, mat2, fig, gs_position, cmap='vlag'):
     # Create colorbar
     cb = fig.colorbar(hm2.collections[0], cax=cax, orientation='vertical')
     cb.ax.tick_params(labelsize=7, length=3, width=0.6)
-    cb.set_label('IgG-reactivity\n(row z-score)', fontsize=8, labelpad=8)
+    cb.set_label('Peptide–participant detections\n(row z-score)', fontsize=8, labelpad=8)
     cb.outline.set_linewidth(0.8)
 
     return (ax1, ax2), cax
@@ -435,181 +443,56 @@ def create_panel_C(g1, mat1, g2, mat2, fig, gs_position, cmap='vlag'):
 def create_panel_D(df_counts, df_phage, category_cols, axes_row,
                    suffix_serum='_serum', suffix_intestine='_intestine',
                    subject_regex_counts=r'^(\d+)', subject_regex_phage=r'^(\d+)$',
-                   require_positive_both=True, min_value=0.0,
-                   require_immuno_present=True, min_immuno=1.0,
+                   require_positive_both=False, min_value=0.0,
+                   require_immuno_present=False, min_immuno=0.0,
                    add_category_vc=True):
+    """Original three-scatter style, with corrected precomputed observations.
+
+    df_counts contains unique participant-category observations. df_phage holds
+    conditional model statistics and participant-clustered trend bands.
+    The frozen original data aggregation and regression are retained separately
+    in source_code/originals/Panel3_code.py and are not executed here.
     """
-    Create three correlation plots showing IgG-reactivity vs translocation.
-
-    Parameters:
-    -----------
-    df_counts : pd.DataFrame
-        Count data with intestine and serum samples
-    df_phage : pd.DataFrame
-        PhageScan IgG-reactivity data
-    category_cols : list
-        List of 3 category columns to analyze
-    axes_row : list
-        List of 3 matplotlib axes
-    """
-    panel_titles = [
-        'by phage host',
-        'by phage lifecycle', 
-        'by phage protein function'
-    ]
-
-    def _is_num(s):
-        try:
-            return pd.api.types.is_numeric_dtype(df_counts[s])
-        except:
-            return False
-
-    # Identify sample columns
-    serum_cols = [c for c in df_counts.columns 
-                  if c.endswith(suffix_serum) and _is_num(c)]
-    intest_cols = [c for c in df_counts.columns 
-                   if c.endswith(suffix_intestine) and _is_num(c)]
-
-    def parse_subject(col):
-        base = re.sub(f'{re.escape(suffix_serum)}$', '', col)
-        base = re.sub(f'{re.escape(suffix_intestine)}$', '', base)
-        m = re.match(subject_regex_counts, base)
-        return m.group(1) if m else base
-
-    # Find shared subjects
-    subjects_counts = set(parse_subject(c) for c in serum_cols + intest_cols)
-    phage_subject_cols = [c for c in df_phage.columns 
-                          if re.match(subject_regex_phage, str(c))]
-    subjects_phage = set(str(c) for c in phage_subject_cols)
-    shared_subjects = sorted(subjects_counts.intersection(subjects_phage))
-    sample_cols = sorted(set(serum_cols + intest_cols))
-
-    # Process each category
-    for ax, category_col, title in zip(axes_row, category_cols, panel_titles):
-        # Aggregate counts by category
-        cat_counts = (df_counts.groupby(category_col, dropna=False)[sample_cols]
-                               .sum(min_count=1).reset_index())
-
-        # Convert to long format
-        long_counts = cat_counts.melt(id_vars=[category_col], 
-                                     var_name='sample', value_name='value')
-
-        # Identify tissue type
-        long_counts['tissue'] = np.where(
-            long_counts['sample'].str.endswith(suffix_serum), 'serum',
-            np.where(long_counts['sample'].str.endswith(suffix_intestine), 
-                    'intestine', np.nan)
-        )
-
-        # Extract subject IDs
-        bases = (long_counts['sample']
-                   .str.replace(f'{re.escape(suffix_serum)}$', '', regex=True)
-                   .str.replace(f'{re.escape(suffix_intestine)}$', '', regex=True))
-        long_counts['subject'] = [
-            re.match(subject_regex_counts, b).group(1) 
-            if re.match(subject_regex_counts, b) else b
-            for b in bases
-        ]
-
-        # Filter to shared subjects
-        long_counts = long_counts[long_counts['subject'].isin(shared_subjects)]
-
-        # Pivot to wide format (serum vs intestine)
-        wide_pairs = (long_counts.pivot_table(
-            index=[category_col, 'subject'],
-            columns='tissue', values='value', aggfunc='mean')
-            .reindex(columns=['serum', 'intestine'])
-            .dropna()
-        )
-
-        # Filter for positive values if requested
-        if require_positive_both:
-            wide_pairs = wide_pairs[
-                (wide_pairs['serum'] > min_value) & 
-                (wide_pairs['intestine'] > min_value)
-            ]
-
-        wide_pairs = wide_pairs.reset_index()
-
-        # Calculate translocation score
-        wide_pairs['log2fc'] = np.log2(
-            (wide_pairs['intestine'] + 1.0) / (wide_pairs['serum'] + 1.0)
-        )
-
-        # Process PhageScan data
-        phage_by_cat = (df_phage.groupby(category_col, dropna=False)[phage_subject_cols]
-                               .sum(min_count=1).reset_index())
-        phage_long = phage_by_cat.melt(id_vars=[category_col], 
-                                      var_name='subject', value_name='immuno_count')
-        phage_long['subject'] = phage_long['subject'].astype(str)
-        phage_long = phage_long[phage_long['subject'].isin(shared_subjects)]
-
-        if require_immuno_present:
-            phage_long = phage_long[phage_long['immuno_count'] > min_immuno]
-
-        # Merge datasets
-        obs = wide_pairs.merge(phage_long, on=[category_col, 'subject'], how='inner')
-
-        # Calculate statistics
-        obs_m = obs.dropna(subset=['log2fc', 'immuno_count', 'subject']).copy()
-        obs_m['subject'] = obs_m['subject'].astype(str)
-        obs_m['cat_str'] = obs_m[category_col].astype(str)
-
-        # Mixed model
-        try:
-            if add_category_vc:
-                model = smf.mixedlm(
-                    "log2fc ~ immuno_count", 
-                    data=obs_m,
-                    groups=obs_m["subject"],
-                    vc_formula={"catVC": "0 + C(cat_str)"}
-                )
-            else:
-                model = smf.mixedlm(
-                    "log2fc ~ immuno_count", 
-                    data=obs_m,
-                    groups=obs_m["subject"]
-                )
-            fit = model.fit(reml=True, method="lbfgs", maxiter=300, disp=False)
-            mixed_beta = float(fit.params.get('immuno_count', np.nan))
-            mixed_p = float(fit.pvalues.get('immuno_count', np.nan))
-        except:
-            mixed_beta = np.nan
-            mixed_p = np.nan
-
-        # Spearman correlation
-        spear = stats.spearmanr(obs['immuno_count'], obs['log2fc'], nan_policy='omit')
-
-        # Create plot
+    required = {'category_axis', 'participant_id', 'igg_enrichment_score', 'relative_abundance_contrast'}
+    if not required.issubset(df_counts.columns):
+        raise ValueError('Expected corrected participant-category observations')
+    titles = ['Phage host', 'Phage lifestyle', 'Protein function']
+    for ax, category_col, title in zip(axes_row, category_cols, titles):
+        obs = df_counts.loc[df_counts.category_axis == category_col]
+        row = df_phage['statistics'].set_index('category_axis').loc[category_col]
+        trend = df_phage['trends'][category_col]
+        if obs.participant_id.nunique() != 29 or not obs.igg_enrichment_score.gt(0).all():
+            raise ValueError('Expected all positive-score observations from 29 participants')
+        if len(obs) != int(row.observations):
+            raise ValueError('Plotted observations must match the conditional model')
+        # Original point appearance; conditional fit and cluster-covariance CI.
         sns.regplot(
-            data=obs, x='immuno_count', y='log2fc',
+            data=obs, x='igg_enrichment_score', y='relative_abundance_contrast',
+            fit_reg=False,
             scatter_kws=dict(s=20, alpha=0.6, edgecolor='none', color='#1f77b4'),
             line_kws=dict(color='crimson', lw=1.5), ax=ax
         )
-
-        # Add reference line at y=0
+        ax.fill_between(trend.igg_enrichment_score, trend.ci_lower, trend.ci_upper,
+                        color='crimson', alpha=0.15, linewidth=0, zorder=1)
+        ax.plot(trend.igg_enrichment_score, trend.fitted, color='crimson', lw=1.5, zorder=2)
         ax.axhline(0, color='k', lw=0.8, linestyle='--', alpha=0.5)
-
-        # Labels and title
         ax.set_title(title, fontsize=9, pad=8)
-        ax.set_xlabel('IgG-reactivity\n(reads per subject-category)', fontsize=8)
-
+        ax.set_xlabel('Phage-specific IgG\nreactivity score (>0)', fontsize=8)
+        zero_label=f"Zero IgG scores omitted\n{int(row.zeros_not_plotted):,} / {int(row.full_data_observations):,}"
+        ax.text(0.5,-0.32,zero_label,transform=ax.transAxes,ha='center',va='top',fontsize=7)
         if ax == axes_row[0]:
-            ax.set_ylabel('Translocation score\nlog₂(intestine/serum)', fontsize=8)
+            ax.set_ylabel('Relative abundance contrast\n' + r'$\log_2$[(mucosa CPM+1)/(serum CPM+1)]', fontsize=8)
         else:
             ax.set_ylabel('')
-
-        # Statistics annotation
         stat_text = (
-            f"ρ={spear.correlation:.2f}, p={spear.pvalue:.1e}\n"
-            f"β={mixed_beta:.2f}, p={mixed_p:.1e}"
+            f"β = {row.beta_category_adjusted:.3f}\n"
+            f"P = {row.participant_cluster_t_p:.3f}; q = {row.BH_q_three_panels:.3f}\n"
+            f"ρ = {row.spearman_rho_descriptive:.2f} (descriptive)"
         )
         ax.text(0.97, 0.97, stat_text, transform=ax.transAxes,
-               ha='right', va='top', fontsize=7,
-               bbox=dict(facecolor='white', alpha=0.75, edgecolor='gray', 
-                        linewidth=0.5, boxstyle='round,pad=0.4'))
-
-        # Grid and styling
+                ha='right', va='top', fontsize=7,
+                bbox=dict(facecolor='white', alpha=0.75, edgecolor='gray',
+                          linewidth=0.5, boxstyle='round,pad=0.4'))
         ax.grid(alpha=0.2, linestyle=':', linewidth=0.5)
         ax.tick_params(labelsize=7)
 
@@ -692,7 +575,7 @@ def create_multipanel_figure(
 
     # Figure dimensions (Nature: double column = 183mm = 7.2 inches)
     fig_width = 183/25.4  # Convert mm to inches
-    fig_height = 10.5     # Adjusted for content
+    fig_height = 11.4     # Adjusted for content
 
     print(f"\nFigure size: {fig_width:.2f} × {fig_height:.2f} inches")
     print(f"Resolution: {dpi} DPI")
@@ -703,14 +586,14 @@ def create_multipanel_figure(
     gs_main = gridspec.GridSpec(
         3, 2,
         figure=fig,
-        height_ratios=[3.5, 4.0, 2.8],
-        width_ratios=[1, 1],
+        height_ratios=[4.1, 4.0, 2.8],
+        width_ratios=[.88, 1.12],
         hspace=0.38,
         wspace=0.35,
         left=0.08,
         right=0.92,
         top=0.96,
-        bottom=0.06
+        bottom=0.085
     )
 
     print("\n" + "-"*60)
@@ -720,7 +603,8 @@ def create_multipanel_figure(
     # ============ PANEL A (top left) ============
     ax_A = fig.add_subplot(gs_main[0, 0])
     create_panel_A(heatmap_df_tmm, ax_A)
-    ax_A.text(-0.15, 1.05, 'A', transform=ax_A.transAxes,
+    ax_A.set_title('Cohort-wide protein-description groups', fontsize=8.5, pad=17)
+    ax_A.text(-0.15, 1.12, 'A', transform=ax_A.transAxes,
              fontsize=12, fontweight='bold', va='top')
     print("✓ Panel A completed (with N counts)")
 
@@ -741,7 +625,7 @@ def create_multipanel_figure(
     # Add colorbar for Panel B (moved right)
     cbar_ax_B = fig.add_axes([0.94, 0.72, 0.015, 0.20])
     cbar_B = plt.colorbar(scatter, cax=cbar_ax_B, orientation='vertical')
-    cbar_B.set_label('IgG-reactivity\n(mean)', fontsize=8, labelpad=8)
+    cbar_B.set_label('IgG-recognized peptides\n(mean per participant)', fontsize=8, labelpad=8)
     cbar_B.ax.tick_params(labelsize=7, length=3, width=0.6)
     cbar_B.outline.set_linewidth(0.8)
 

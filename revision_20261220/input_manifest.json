@@ -1,0 +1,1792 @@
+{
+  "release": "spectrum02548-26-resubmission-20261220",
+  "files": [
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/reference/full_data/Figure6D_phage_host_norm2_trend.tsv",
+      "sha256": "18694acab07775e126ef38e4a36ef96a401cae0b4187a70782ab8358f6809f1d",
+      "bytes": 11116
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/reference/full_data/Figure6D_phage_predicted_lifecycle_trend.tsv",
+      "sha256": "605a99c09e751e1b1b6825864983a203be45fcbe0417ffa875a16e0ad924a765",
+      "bytes": 11019
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/reference/full_data/Figure6D_protein_predicted_label_trend.tsv",
+      "sha256": "e0949b09dfeca69714de04cf69adfab10fbe0a45cb26729f95712bac85680f09",
+      "bytes": 11094
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/reference/full_data/Figure6_caption.txt",
+      "sha256": "100b862c6316a414e8c24cc4d170dbe2408dac6b941181495d87369d897ef11d",
+      "bytes": 4061
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/reference/full_data/model_statistics.tsv",
+      "sha256": "cf55e71a442ee184787e6397e559e478d0493f1e290b19025ab7184af0a10b66",
+      "bytes": 804
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/reference/full_data/observations.tsv",
+      "sha256": "cca4dc73eb28bb7ca4a31518d5446ddd459a0da120e1f42554bfc8eaac6b4cb4",
+      "bytes": 139750
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6A_annotation_coverage.tsv",
+      "sha256": "68a7fd11abea020b1cc0310a919e609014ea6b935db89c05361e0b939f7c8b5a",
+      "bytes": 198
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6A_missing_protein_description.tsv",
+      "sha256": "91649e27f986086d2497b1b882d9a46aca86e93ecbba518a18fef05c84d08551",
+      "bytes": 75008
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6A_protein_description_sets.tsv",
+      "sha256": "73501f5ee021bcaeaa363560c4021c6fe6c196fc13de31e5bc7b037404d1eea3",
+      "bytes": 6908
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6A_sequence_to_protein_description.tsv",
+      "sha256": "853ea3446d9d3fa40158b8cf9bf97b2999dd16ad6ff546861c0d73ba6092fb1b",
+      "bytes": 151615
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6B_protein_group_scatter.tsv",
+      "sha256": "99724eeb3e11e169c002130ffab58d2f841a2770ba61419ba2423cb8b603c1b1",
+      "bytes": 3559
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6C_Family_counts.tsv",
+      "sha256": "3a1d7e54bb1e4a76d77abf20d8bc413aaab16f7752f55e289afcf422f9773fc1",
+      "bytes": 702
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6C_Family_row_zscore.tsv",
+      "sha256": "00a55b0fcaf5f9e340371c46237312f47c185ebac64ba9114432f4fa7a584e56",
+      "bytes": 3697
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6C_phage_predicted_lifecycle_counts.tsv",
+      "sha256": "f1734da2cedb32dd9b3419de641c62200f655c7b50f173ebbd19d28bdb4fb7c7",
+      "bytes": 259
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6C_phage_predicted_lifecycle_row_zscore.tsv",
+      "sha256": "2eeff198271f599ae44e75d32f54e0d34863f88f32d937faf87466956dbe6462",
+      "bytes": 787
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_category_filter_summary.tsv",
+      "sha256": "9a3db223768800ebfb749e612cc9c7b5bb3d188a58c5b5bc2e27de5fba576412",
+      "bytes": 392
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_category_selection.tsv",
+      "sha256": "f9d37cace538374129c8243b6aaefd131b660d2eb0f24bf92826b85d5a63e31b",
+      "bytes": 12062
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_conditional_model_statistics.tsv",
+      "sha256": "6e3c9e4a8849bb7189742d4e8db6009f53f6d9726fe4a6cd47750acc3d48c546",
+      "bytes": 1322
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_excluded_category_observations.tsv",
+      "sha256": "f56d4ea1d92552c1dc747779057264d8b69fd7fd853ca00483d0b30274c55070",
+      "bytes": 135828
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_full_data_observations.tsv",
+      "sha256": "cca4dc73eb28bb7ca4a31518d5446ddd459a0da120e1f42554bfc8eaac6b4cb4",
+      "bytes": 139750
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_observation_selection.tsv",
+      "sha256": "64551338b3c6932f1280693e213b8ad58365182e827f19ac70ea879874def421",
+      "bytes": 164129
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_phage_host_norm2_cluster_covariance.tsv",
+      "sha256": "d518ed8008ec000ff79e2a38b75ecd25cf3112b1c78b1b071f3318e3fcccbc76",
+      "bytes": 38710
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_phage_host_norm2_conditional_trend.tsv",
+      "sha256": "ce08fc35d63d6c009f1d8224ce487978bad92bd44c18eba0bcc1b295c13ed200",
+      "bytes": 13869
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_phage_host_norm2_model_coefficients.tsv",
+      "sha256": "07176e0969e81c1d7738ecf8118f3a7b76579c59353f1ed013f461c8aad8afb9",
+      "bytes": 1799
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_phage_host_norm2_positive_observations.tsv",
+      "sha256": "53e8351157586f564269c7fcca939f556cd60c4a093a1e13fb98fa2aa31ddab7",
+      "bytes": 17905
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_phage_host_norm2_score_contributions.tsv",
+      "sha256": "e334792ca9284da65c4ae22ecd0546e7fb8e0d7eda6985c51c25b2e41f12ab6a",
+      "bytes": 19322
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_phage_host_norm2_vOTU_membership.tsv",
+      "sha256": "97474c8a5ee94f7dffc579c55683840404a112bf77cec313ff815f1abb873ddd",
+      "bytes": 22322
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_phage_predicted_lifecycle_cluster_covariance.tsv",
+      "sha256": "b45bda77b7e818c952d880295384cbcce62011660a3eaaeb4645c3f63a1d4607",
+      "bytes": 256
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_phage_predicted_lifecycle_conditional_trend.tsv",
+      "sha256": "8b2858059b509627697641cff2136ec7898ae2f17ca20d40455b17eb311abca5",
+      "bytes": 13846
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_phage_predicted_lifecycle_model_coefficients.tsv",
+      "sha256": "89cc6767e5c2efc3a6a498982bcdec91314b9417251cda55ae9b0299b4a69bd4",
+      "bytes": 113
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_phage_predicted_lifecycle_positive_observations.tsv",
+      "sha256": "f84570aee1fd2bfa64db9eef7cc2376295b40a4b044baff77eafe4aa543e0e88",
+      "bytes": 6473
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_phage_predicted_lifecycle_score_contributions.tsv",
+      "sha256": "84a067d58574256b7c1aa6471ea255db37aab835ab40a1ce716d5b9df864558a",
+      "bytes": 23007
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_phage_predicted_lifecycle_vOTU_membership.tsv",
+      "sha256": "c0986a029f3f76764af8a8db28f7cffca3553742467e46f5ecca512fe8203209",
+      "bytes": 16769
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_positive_category_support.tsv",
+      "sha256": "a0fef0d5789b5115635d602058125fdde59d413583668bd8cd24bf3b482c067d",
+      "bytes": 2571
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_positive_observations.tsv",
+      "sha256": "4f77a6625e8e3d1abb88ef08bc243cdbf20fd3d4696f8740ed8ae983d7fb9cb5",
+      "bytes": 38467
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_protein_predicted_label_cluster_covariance.tsv",
+      "sha256": "1c329802474fa67541f80bf60670960f71acbc8f077bfeaafcfba52b00923bec",
+      "bytes": 3058
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_protein_predicted_label_conditional_trend.tsv",
+      "sha256": "c69d89fcb489aa73d5d06c672c03a1767de27425f5c17fbc16f66253cd05c302",
+      "bytes": 13884
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_protein_predicted_label_model_coefficients.tsv",
+      "sha256": "499724d0d23eeb08418e6a1e4a6b3676d166aad4b199e95e5cb5c22415a81b0d",
+      "bytes": 375
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_protein_predicted_label_positive_observations.tsv",
+      "sha256": "55a275b303ebd76e8ecc6d2ee65a4b5cc854a1efa8e50a75c3104fda95307c4c",
+      "bytes": 14339
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_protein_predicted_label_score_contributions.tsv",
+      "sha256": "e4178d2416f009526f94c53b94c081f09faabbcfe3f9f0cf6a2aa587f9c38a3c",
+      "bytes": 22856
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_protein_predicted_label_vOTU_membership.tsv",
+      "sha256": "1a1cde16f7a261d5ae77fc0e288e3e2618c575e2fc1c5c0e5f5a38f22be77590",
+      "bytes": 21822
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/Figure6D_zero_score_observations.tsv",
+      "sha256": "0fb23e8af151527c84615a7d854dfed195a6623704ab0322d1881e5838a15030",
+      "bytes": 101408
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/IgG_candidate_enrichment_annotated.tsv",
+      "sha256": "3c1b99ec9abd62857ea909eb8e0c3d45bc1a3b7fb100d305cd5c2bc525914623",
+      "bytes": 213908
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/IgG_candidate_enrichment_contributions.tsv",
+      "sha256": "058bb384807a2504092730031b684f44e7d90fb7a85ccd416fbb6b7fa8983fdf",
+      "bytes": 70390
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/analysis_summary.json",
+      "sha256": "173a8e4dc066c1e87dfb99ea418b52ee15e8147722c4adecb739fdceb766d0b2",
+      "bytes": 4662
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/audit_sequence_group_sets.tsv",
+      "sha256": "4052551f967eae87ecc08014cdaae6c1385364963571380893c1dc9137efcf09",
+      "bytes": 65785
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/corrected_candidate_matrix.tsv",
+      "sha256": "04f0a4fabb2873b28e6e7f63e34243be82a1713a00af58570b40d745528d6548",
+      "bytes": 97606
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/exact_candidate_metagenome_links.tsv",
+      "sha256": "986559c6cbb544a4ed5f4d612fc9b52da39b58135e2a8633ca365e66261bbe60",
+      "bytes": 214
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/participant_order.tsv",
+      "sha256": "72bec49883c5f6b8736b50d2060ecf71d74864ac06e8a2a3a7d0b969713f4019",
+      "bytes": 131
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/sequence_group_annotations.tsv",
+      "sha256": "cf1819af3a278dfd86f175c320f07ee413e55ff0176ed572c111fa0187b237db",
+      "bytes": 818973
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/figure6/tables/sequence_group_vOTU_edges.tsv",
+      "sha256": "f33f3c690700376c032571ad8a8c879d4e7d902a1d07d6ed44bd32511f587c5c",
+      "bytes": 282781
+    },
+    {
+      "path": "Spectrum02548-26_analysis/approved_figures/input_locations.json",
+      "sha256": "ca2053e1af9ad64777796dc71d89a89008a4492fe36e2827307d4beb566bdc98",
+      "bytes": 5107
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/cleaned_vOTU_reps_genes_CDS_amr.txt",
+      "sha256": "d9d36ba9ab0af73911392c28f9d1f5a0f3f7917e87a255376c86bd2f3c2d387c",
+      "bytes": 25773
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/co_detection_column_crosswalk.tsv",
+      "sha256": "ec10bdd0f6011e0afe6146922f36085aedd5b61acf62e0af44f417e22e5a3412",
+      "bytes": 2866
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/definition_sensitivity.tsv",
+      "sha256": "cabf8e5728413521f8c06a0b234b729a8dcf6b1b520aec0eee5b8ef0dd872d6b",
+      "bytes": 2411
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/figure_translocation_panel.sequence_features.tsv",
+      "sha256": "24f65e9829e722988c2d6756f1c6cb92479955fb95f7c5775e72c2aad7bab5ec",
+      "bytes": 965134
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/merged_tpm_pharokka_tax.tsv",
+      "sha256": "c3ca8566a2eb139c6293f97135d5fbb4c1ab558bf33bcc46a7ee28bf8fdf845b",
+      "bytes": 22476618
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/mouse_source_check.json",
+      "sha256": "6c83628bc6b6a8c7243ffbb99d42db44575d454b480f15bccac2e391f5df2f02",
+      "bytes": 1589
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/old_vs_new_summary.json",
+      "sha256": "9673daf10edf1f2ead180e639fc23edf64b5efdfad63cb3b6ae4d0d9185bec50",
+      "bytes": 900
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/original_call_flags.tsv",
+      "sha256": "1b69c7a3855c3c01698579c00ba64a45e68b176da352b794f4d9a7ffa309ecad",
+      "bytes": 982655
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/original_overlap_calls_trace.tsv",
+      "sha256": "aa59946d0e46217c706e808f703adccb9505024e81c995197769ffb3e03db42b",
+      "bytes": 1897
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/phagescan_candidate_enrichments.tsv",
+      "sha256": "737a6ee56ff3328261e10cce65559bbc4375368c84dd2066bf14b9f4bfabd6fa",
+      "bytes": 56832
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/phagescan_candidate_metagenome_links.tsv",
+      "sha256": "2d79c1d1a9e28623444b5968ab9d49ade739cbc322455af7aa8282b476124455",
+      "bytes": 720
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/phagescan_depth_sensitivity.tsv",
+      "sha256": "002964c0b9448d44c2b34e33735b4aabc8eec51271e7d2d4100069b6a9a8223e",
+      "bytes": 188
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/phagescan_enrichment_sensitivity.tsv",
+      "sha256": "47a3040cd50e3af214bf80b501546a5538d94bfb800ed7904653b3a2ca1089e8",
+      "bytes": 3124
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/phagescan_library_qc.tsv",
+      "sha256": "f790f1de2bc2a5d21d5c08ff4cfa1064af1e56db5ebeb6eb745cdb42c05bf3ed",
+      "bytes": 39412
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/phagescan_mapped_input_support.tsv",
+      "sha256": "522f7d483e831196f2b657fbb278ac50ebb3a50cdfdbeec08031680c35397ddd",
+      "bytes": 152
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/phagescan_metagenome_map_summary.tsv",
+      "sha256": "59bdbcf2c824faddfd6e7276b1a82f6ef8a9151d8df8ba9ae391f7ff5a8619e5",
+      "bytes": 180
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/phagescan_overlap_attrition.tsv",
+      "sha256": "6678bf6ee666e0dbd60dfe7517b58c561bc692ddcc12657acdd0b363771059fe",
+      "bytes": 498
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/phagescan_overlap_permutation_summary.tsv",
+      "sha256": "b364423bb7a79b1802fff72ccf76722df36487bf91fafb88ac2c520d442c4c27",
+      "bytes": 10065
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/phagescan_participant_flow.tsv",
+      "sha256": "f1ab45fdeb01d544abe2dc32402fba3718ab912e81f45100524b15e5fb7f5be7",
+      "bytes": 1043
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/phagescan_participant_overlap.tsv",
+      "sha256": "c04862e7ed118bf2566c1f14d1ca2153e3848ce188526f5cbd90eaf0c8658fe9",
+      "bytes": 36377
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/phagescan_summary.json",
+      "sha256": "d8faa97b5a47ce3d8e0b9103efd550f691243580625a6671cddf8a06508e579c",
+      "bytes": 1291
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/seqkit_stats_R1.tsv",
+      "sha256": "395214a0b52aef57b1cc7d96c1dc61bce6f5b20703897b7dc8ac3a982347a371",
+      "bytes": 5580
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/supp_table_sequencing_depth_post_host_depletion.tsv",
+      "sha256": "233a2bfe76141719b09f9a20467153bf5cc915a6367eda585c0069e129e8332c",
+      "bytes": 5711
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/taxonomy_counts_vOTU.normalized_counts_cpm_tmm.tsv",
+      "sha256": "bb02cb320c7a3b7bae3b03bc2c893f1354b26254e8273ebb12f1949d4d40484b",
+      "bytes": 2797281
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/tidy_all_sequences_with_translocated.tsv",
+      "sha256": "421a3e6624a67193eb169028cc56089fc5e0b0caf9ac1dd98c44f330686d5eac",
+      "bytes": 3674593
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/vOTU_coverm_TPM.tsv",
+      "sha256": "d5de41f0d3a009a9d348b300a6bb680c4daba71d8fdfc846ed521c56010ce875",
+      "bytes": 1553076
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/vOTU_coverm_counts.tsv",
+      "sha256": "24181f75f60bf6f00793e7bf2c3d200db39b5025b7f03edce27c104822349561",
+      "bytes": 1044759
+    },
+    {
+      "path": "Spectrum02548-26_analysis/inputs/vOTU_reps_defense_finder_genes.tsv",
+      "sha256": "7b0820a4f6df5a8e013b2db69be495cc3d5fe7f4c6ac2df1645353af094d2d6d",
+      "bytes": 44718
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/AMR_and_stress_source_calls.tsv",
+      "sha256": "6176a6d97c681a0b6a90428cd194a4ce990e86070cebf72d3529149fdcc1a948",
+      "bytes": 41529
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/Figure4_family_mean_richness.tsv",
+      "sha256": "8c4efd43f3c0b0637a65e93c001f18064e8c69e480db005a9c3c674e08eb5c4c",
+      "bytes": 660
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/Figure5_CDS_category_counts.tsv",
+      "sha256": "680f601faef58dbe72b246395f072f3214f21743ba9022bb5bf689cb1ee08fdb",
+      "bytes": 334
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/defense_candidate_loci.tsv",
+      "sha256": "f03e239df4ec416e2fd8d05c00ef201b411f2c1b48bdd783f39d14889bde9489",
+      "bytes": 37685
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/defense_gene_hits.tsv",
+      "sha256": "5d5ca2f3adc485c2f941cee4fb5feeb3aef9975c27a7ca79671307595c313815",
+      "bytes": 63232
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/depth_associations.tsv",
+      "sha256": "ef70ac9aaa809029fb0232d33328589dd757300c5c79de392a99780f124a4836",
+      "bytes": 1081
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/detection_sensitivity.tsv",
+      "sha256": "7fe86fe2ed287c84332159e1b6408cd09f341d0949d39aa8f0a42d0998033208",
+      "bytes": 558
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/functional_call_summary.tsv",
+      "sha256": "4fc34b07b06f2872a7528e192325682db6fe018646bb469d992b5611875918ed",
+      "bytes": 1825
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/library_depth_and_crosswalk.tsv",
+      "sha256": "f519becf93e797919ae9904b5582c9f7e6a0c5541a49a70fabd49685c992b479",
+      "bytes": 18774
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/mouse_reported_aggregate_means.tsv",
+      "sha256": "37b2ec4a0b53523f7e301952b22c81df1e89df2c8bb55b2ee732544f2a25830e",
+      "bytes": 711
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/old_vs_new_definition_sensitivity.tsv",
+      "sha256": "cabf8e5728413521f8c06a0b234b729a8dcf6b1b520aec0eee5b8ef0dd872d6b",
+      "bytes": 2411
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/old_vs_new_original_call_flags.tsv",
+      "sha256": "ab858e4d46ffbe6838061138628ca95e63a0a1be7c75022b712042eeb188ba17",
+      "bytes": 997713
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/old_vs_new_original_overlap_calls_trace.tsv",
+      "sha256": "f284bd8e2a1b30b9ea3482b13673bfc2f79561150e3adc1a8ad2ae33497c0247",
+      "bytes": 1917
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/participant_detection.tsv",
+      "sha256": "86126847fb04025fa54ff5545f374549dff42e008f9a8a9b2ee33077623a8b36",
+      "bytes": 22110
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/participant_rarefaction_summary.tsv",
+      "sha256": "0917816b8ed440b2781e535e830999130846240e12e39f6efcbd318e46db355a",
+      "bytes": 2240
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/phagescan_candidate_enrichments.tsv",
+      "sha256": "737a6ee56ff3328261e10cce65559bbc4375368c84dd2066bf14b9f4bfabd6fa",
+      "bytes": 56832
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/phagescan_candidate_metagenome_links.tsv",
+      "sha256": "2d79c1d1a9e28623444b5968ab9d49ade739cbc322455af7aa8282b476124455",
+      "bytes": 720
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/phagescan_depth_sensitivity.tsv",
+      "sha256": "002964c0b9448d44c2b34e33735b4aabc8eec51271e7d2d4100069b6a9a8223e",
+      "bytes": 188
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/phagescan_enrichment_sensitivity.tsv",
+      "sha256": "b5314e187877bd377701a5edbcb4fde9756e51d29618826a19b44d573d37c4f0",
+      "bytes": 3182
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/phagescan_library_qc.tsv",
+      "sha256": "7a12c33161b10b15d46b547301d615cce64b433b94d56cdecea0ba8ed5c917f1",
+      "bytes": 40494
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/phagescan_mapped_input_support.tsv",
+      "sha256": "522f7d483e831196f2b657fbb278ac50ebb3a50cdfdbeec08031680c35397ddd",
+      "bytes": 152
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/phagescan_metagenome_map_summary.tsv",
+      "sha256": "59bdbcf2c824faddfd6e7276b1a82f6ef8a9151d8df8ba9ae391f7ff5a8619e5",
+      "bytes": 180
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/phagescan_overlap_attrition.tsv",
+      "sha256": "6678bf6ee666e0dbd60dfe7517b58c561bc692ddcc12657acdd0b363771059fe",
+      "bytes": 498
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/phagescan_overlap_permutation_summary.tsv",
+      "sha256": "26c3748bd872da51f4dd3a5f3ef1aaf4507a8122cbc036283cb0a5883a30f14a",
+      "bytes": 10385
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/phagescan_participant_flow.tsv",
+      "sha256": "f1ab45fdeb01d544abe2dc32402fba3718ab912e81f45100524b15e5fb7f5be7",
+      "bytes": 1043
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/phagescan_participant_overlap.tsv",
+      "sha256": "184959d40d9bac3714d63530e948a2bc62403efb231568fc952cbc8addf9e6d2",
+      "bytes": 38473
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/public_accession_crosswalk.tsv",
+      "sha256": "432ef494f5e243396f7377c2424609aba7e11f3dccbe0210a71e33406275a508",
+      "bytes": 23699
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/rarefaction_draws.tsv",
+      "sha256": "bc87ea768d7c0633f670db8adca5c2f4eb55f577d8f4177d27c53616957dfd7c",
+      "bytes": 368361
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/rarefaction_summary.tsv",
+      "sha256": "0c876b6c863dc6c436c074c0647cdc4215e3c9493ff491532d79c9d95c6bcb9a",
+      "bytes": 1977
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/retained_vOTU_counts.tsv",
+      "sha256": "1a3e568e1693e007992aaced0c8781195e2a710be18d77f8ad29ad69ce02870d",
+      "bytes": 1000054
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/retained_vOTU_taxonomy.tsv",
+      "sha256": "cdbd541c0b19181917262a22ea4f383c9211a368c54ce5466810cdb649d4ac87",
+      "bytes": 665484
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/sequence_feature_descriptions.tsv",
+      "sha256": "428cbda4e22e0300a0b51ac0ee4df5bab1d26be92c7ff0d9879d6bc06f6f1ea9",
+      "bytes": 5398
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/sequence_features_and_groups.tsv",
+      "sha256": "9301b7c583878c9839cc282f75d2d33330dd5a5155265bfbd76e3f5fcab0235b",
+      "bytes": 2247762
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/sequencing_QC_checks.tsv",
+      "sha256": "82f6df176dd9f232afc8127d42673fbb203a318776191ea9ee72e72ac2cb56d9",
+      "bytes": 287
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/sequencing_QC_summary.tsv",
+      "sha256": "836e71085230724a03d63a40e710b892d79bcc8b0c94f84204b1fea93067cbab",
+      "bytes": 339
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/source_TMM_CPM.tsv",
+      "sha256": "b4adb3b331a93bbefa26f24413e2c3574de6434ea925ba73959f03eb050df2dd",
+      "bytes": 2790809
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/trimmed_detection_baselines.tsv",
+      "sha256": "4be5ca45a08e68f90daebd09b61d65c760c61e70046d644f1afcc596ad52238d",
+      "bytes": 3149
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/trimmed_pair_cohorts.tsv",
+      "sha256": "b36d80b46949035f755fdd2643af05fca699c9966a6a403a3aa9315e1b376da4",
+      "bytes": 7933
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/trimmed_participant_summary.tsv",
+      "sha256": "f28472084e2ce7abcaa154d7c666701a2e588d4d29cc5d5f49f5cb5a13fb23c0",
+      "bytes": 165007
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/trimmed_rarefaction_draws.tsv.gz",
+      "sha256": "0ae380571d3e7b0aaae1790942c4cf3a140660cd8e6229a737e6e15d6f52f14c",
+      "bytes": 693212
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/trimmed_rarefaction_summary.tsv",
+      "sha256": "65e5639d81a6af906feea971ee518b0e5b717bc43989b72c24986f4aca966be3",
+      "bytes": 37934
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/unique_CDS_annotations.tsv",
+      "sha256": "fd47b79c1c0e81210e7006a9edb7cb98a21dde75f1f0e8ab8955c9a5f0cbf42d",
+      "bytes": 7032170
+    },
+    {
+      "path": "Spectrum02548-26_analysis/tables/vOTU_detection_groups.tsv",
+      "sha256": "447543422b9a2f484ef7c538be6ec34d7e11fbf345c1430293c2c61d26d43c0d",
+      "bytes": 1063654
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/analysis_manifest.json",
+      "sha256": "d044217ae55a452ce166c6b52e05cdbd7a9b69d27de1475e3b91f90d3a741366",
+      "bytes": 576
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_files/background/background_representation.tsv.gz",
+      "sha256": "e953210b1d1e69dd2b3012c57361cc1317ffc4b5fab356998b60ba32395f3cac",
+      "bytes": 3550674
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_files/background/candidate_enrichments.tsv",
+      "sha256": "737a6ee56ff3328261e10cce65559bbc4375368c84dd2066bf14b9f4bfabd6fa",
+      "bytes": 56832
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_files/counts/libraries.tsv",
+      "sha256": "9289c565e0dc2b132c3f1265339fa9192f6ca86e155105b16d7ea2d39556ef1b",
+      "bytes": 2826
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_files/counts/library_qc.tsv",
+      "sha256": "f790f1de2bc2a5d21d5c08ff4cfa1064af1e56db5ebeb6eb745cdb42c05bf3ed",
+      "bytes": 39412
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_files/counts/peptide_groups.tsv.gz",
+      "sha256": "682a3f556cc6300757bc0a28031b829c2ff7055b08fc17f4a41c36eb520ef0cb",
+      "bytes": 12776384
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_files/counts/sequence_group_counts_all.npz",
+      "sha256": "5c363aa82083f3f86931e905afab55dbb31bb11fd1b40149139d2aea8ab91286",
+      "bytes": 5329301
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_files/counts/sequence_group_counts_strict.npz",
+      "sha256": "9a4e83529754fb6e0228f9a5c9fc1bf282938af2b37c70a0983bcc2303d47ab6",
+      "bytes": 2751486
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_files/original/legacy_notebook_code_excerpts.json",
+      "sha256": "12ca9cfb828a7abd28de8d5226e062939146cdc3eb5161218280507dfd7022af",
+      "bytes": 12257
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_files/original/sample_specific_oligo_hits_EXCLUDED.xlsx",
+      "sha256": "a20e3df5534150c8ba51bad8dd7132957ba254a9754cbb83b9334ab46a04d497",
+      "bytes": 2950486
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_files/original/sum_table.csv",
+      "sha256": "09860419c6784073fd0f4799dafe875338d8ebf2a399c30e12b2728a147fb7f8",
+      "bytes": 183741
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_files/provenance/analysis_policy.json",
+      "sha256": "7a86088b1fc0850c47457b0cd9b7f8264c9562d677d7b39fc57c0bab322158a0",
+      "bytes": 1203
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_files/provenance/count_matrix_manifest.json",
+      "sha256": "ee69a9ba720cc4bbcf5193c5095ff98179f6c443c43359ed90cbb14c1895ca12",
+      "bytes": 381
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_files/provenance/environment_manifest.json",
+      "sha256": "beb135bfc1a06a669b6b2fdc184fac42d24f9a0c979fdf6387a03c1770e04a2e",
+      "bytes": 3425
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_files/provenance/previous_analysis_provenance.json",
+      "sha256": "13028a1ee148387940a546076f6f993587f4d21998c3f49c0afb063871556d19",
+      "bytes": 3800
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_files/reference/phagescan_277014.faa",
+      "sha256": "379e5a56ba56c7ab182c8a61a4aa3645bbd63ebbc23d80aa8a6ef9786d38f4d4",
+      "bytes": 23705287
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_manifest.json",
+      "sha256": "20d34c6089ea170e2055581facc6fa644596866a38d297346fc1ce8a1724d43d",
+      "bytes": 5879
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/summary.json",
+      "sha256": "9673daf10edf1f2ead180e639fc23edf64b5efdfad63cb3b6ae4d0d9185bec50",
+      "bytes": 900
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/tables/baseline_source_diagnostic.tsv",
+      "sha256": "01f44bcb4bf8ccc5e869c5f4a4e68fb51044d2899ed3cd5e706038e4e55b5ae5",
+      "bytes": 210
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/tables/common_universe_transition.tsv",
+      "sha256": "fd563118cfb00d8fc9b0d483401069cfc0be0672f52e49452f9bb839fdfa6a4a",
+      "bytes": 150
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/tables/definition_sensitivity.tsv",
+      "sha256": "cabf8e5728413521f8c06a0b234b729a8dcf6b1b520aec0eee5b8ef0dd872d6b",
+      "bytes": 2411
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/tables/fixed_endpoint_overlap_comparison.tsv",
+      "sha256": "09a2bda95ce28d0dfe4c6dc1bf176a556728ec9e73e6fe29153439dabb2ff892",
+      "bytes": 15527
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/tables/identifier_artifacts.tsv",
+      "sha256": "bd07c7023828d8c5c84121bbb5c2deb0f81f86e6d0112ea9680b853425debe1c",
+      "bytes": 147
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/tables/ordered_filter_attrition.tsv",
+      "sha256": "9d83836e28d8a00a58d77db5885c03109eb9f9f9958672c690e7c7bb0f4a8e80",
+      "bytes": 239
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/tables/original_call_flags.tsv",
+      "sha256": "1b69c7a3855c3c01698579c00ba64a45e68b176da352b794f4d9a7ffa309ecad",
+      "bytes": 982655
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/tables/original_overlap_calls_trace.tsv",
+      "sha256": "aa59946d0e46217c706e808f703adccb9505024e81c995197769ffb3e03db42b",
+      "bytes": 1897
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/tables/overlapping_criterion_flags.tsv",
+      "sha256": "eff6d03264d1f044a8554f1d3aeb0ad403e9d45a3fd79fedd48555c256d45ea5",
+      "bytes": 776
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/tables/participant_comparison.tsv",
+      "sha256": "881ac9d77f6b2135b5a60f61ba40f36a3706a4e6a91a05b46d0793c997281bbc",
+      "bytes": 848
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/tables/revised_candidates_original_status.tsv",
+      "sha256": "1fe73c80c87c8e50fee934bf9b5e064dac40c5f1963e59e0bd6b13c6fe0c91c7",
+      "bytes": 65208
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/tables/sensitivity_overlap_calls.tsv",
+      "sha256": "eea23284e0fc01bde378de589f3e7d202fe28a475017ccd92c8786f79ec0ceaa",
+      "bytes": 1560
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/summary.json",
+      "sha256": "d8faa97b5a47ce3d8e0b9103efd550f691243580625a6671cddf8a06508e579c",
+      "bytes": 1291
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/additional_control_overlap_sensitivity.tsv",
+      "sha256": "ed60e80bfccc839616d3739530a0120d06d93a8172effc279e18288c65f26837",
+      "bytes": 2429
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/candidate_enrichments.tsv",
+      "sha256": "737a6ee56ff3328261e10cce65559bbc4375368c84dd2066bf14b9f4bfabd6fa",
+      "bytes": 56832
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/candidate_metagenome_links.tsv",
+      "sha256": "2d79c1d1a9e28623444b5968ab9d49ade739cbc322455af7aa8282b476124455",
+      "bytes": 720
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/construct_diagnostic.tsv",
+      "sha256": "9615c718fd50faea9d78212919613aa2badc662704337590bc55c8838d4ecffb",
+      "bytes": 1371
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/construct_prefix_records.tsv.gz",
+      "sha256": "a2aac72de9cd6d50cc5fcd06aa2d49299d104cc3c8a4e4035ce84e7fc5a85bd6",
+      "bytes": 158497
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/depth_sensitivity.tsv",
+      "sha256": "002964c0b9448d44c2b34e33735b4aabc8eec51271e7d2d4100069b6a9a8223e",
+      "bytes": 188
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/enrichment_sensitivity.tsv",
+      "sha256": "47a3040cd50e3af214bf80b501546a5538d94bfb800ed7904653b3a2ca1089e8",
+      "bytes": 3124
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/heldout_input_calibration.tsv",
+      "sha256": "a2d40d7b7d9f626483a4a28503e5d6e80abb397cc274e462fdfb00475123b225",
+      "bytes": 12282
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/library_qc.tsv",
+      "sha256": "f790f1de2bc2a5d21d5c08ff4cfa1064af1e56db5ebeb6eb745cdb42c05bf3ed",
+      "bytes": 39412
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/mapped_input_support.tsv",
+      "sha256": "522f7d483e831196f2b657fbb278ac50ebb3a50cdfdbeec08031680c35397ddd",
+      "bytes": 152
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/matched_vs_other_overlap_matrix.tsv",
+      "sha256": "c0eae12744123bc1b4741e084026bf24397f9f76f9e12d5a08f48ed1aeb4c6b9",
+      "bytes": 14197
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/metagenome_map_summary.tsv",
+      "sha256": "59bdbcf2c824faddfd6e7276b1a82f6ef8a9151d8df8ba9ae391f7ff5a8619e5",
+      "bytes": 180
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/metagenome_sample_crosswalk.tsv",
+      "sha256": "bfe43063d7dd16738aa1a7cfa1d0721d86b352474ca25763f6fd4bebdc9fcceb",
+      "bytes": 3383
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/overlap_attrition.tsv",
+      "sha256": "6678bf6ee666e0dbd60dfe7517b58c561bc692ddcc12657acdd0b363771059fe",
+      "bytes": 498
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/overlap_permutation_summary.tsv",
+      "sha256": "b364423bb7a79b1802fff72ccf76722df36487bf91fafb88ac2c520d442c4c27",
+      "bytes": 10065
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/participant_flow.tsv",
+      "sha256": "f1ab45fdeb01d544abe2dc32402fba3718ab912e81f45100524b15e5fb7f5be7",
+      "bytes": 1043
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/participant_overlap.tsv",
+      "sha256": "c04862e7ed118bf2566c1f14d1ca2153e3848ce188526f5cbd90eaf0c8658fe9",
+      "bytes": 36377
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/peptide_metagenome_alignment_audit.tsv.gz",
+      "sha256": "b7e66f1768efdcd66b4b6fcb6b92674543b419c8086d3bb092ff85fbd95ce8d6",
+      "bytes": 98632
+    },
+    {
+      "path": "Spectrum02548-26_analysis/upstream_phagescan/review/tables/permutation_participant_order.tsv",
+      "sha256": "d2e0c3c3626fe777c38662dbac7dbdcc0dc23ac2f89a5338c1f49cfe98d143fe",
+      "bytes": 217
+    },
+    {
+      "path": "data_validation_revision/biological_revision/AUTHOR_REFERENCE/figure_sources/Figure6/tables/Figure6A_protein_description_sets.tsv",
+      "sha256": "73501f5ee021bcaeaa363560c4021c6fe6c196fc13de31e5bc7b037404d1eea3",
+      "bytes": 6908
+    },
+    {
+      "path": "data_validation_revision/biological_revision/AUTHOR_REFERENCE/figure_sources/Figure6/tables/Figure6B_protein_group_scatter.tsv",
+      "sha256": "99724eeb3e11e169c002130ffab58d2f841a2770ba61419ba2423cb8b603c1b1",
+      "bytes": 3559
+    },
+    {
+      "path": "data_validation_revision/biological_revision/AUTHOR_REFERENCE/figure_sources/Figure6/tables/Figure6C_Family_row_zscore.tsv",
+      "sha256": "00a55b0fcaf5f9e340371c46237312f47c185ebac64ba9114432f4fa7a584e56",
+      "bytes": 3697
+    },
+    {
+      "path": "data_validation_revision/biological_revision/AUTHOR_REFERENCE/figure_sources/Figure6/tables/Figure6C_phage_predicted_lifecycle_row_zscore.tsv",
+      "sha256": "2eeff198271f599ae44e75d32f54e0d34863f88f32d937faf87466956dbe6462",
+      "bytes": 787
+    },
+    {
+      "path": "data_validation_revision/biological_revision/AUTHOR_REFERENCE/figure_sources/Figure6/tables/Figure6D_conditional_model_statistics.tsv",
+      "sha256": "6e3c9e4a8849bb7189742d4e8db6009f53f6d9726fe4a6cd47750acc3d48c546",
+      "bytes": 1322
+    },
+    {
+      "path": "data_validation_revision/biological_revision/AUTHOR_REFERENCE/figure_sources/Figure6/tables/Figure6D_phage_host_norm2_conditional_trend.tsv",
+      "sha256": "ce08fc35d63d6c009f1d8224ce487978bad92bd44c18eba0bcc1b295c13ed200",
+      "bytes": 13869
+    },
+    {
+      "path": "data_validation_revision/biological_revision/AUTHOR_REFERENCE/figure_sources/Figure6/tables/Figure6D_phage_predicted_lifecycle_conditional_trend.tsv",
+      "sha256": "8b2858059b509627697641cff2136ec7898ae2f17ca20d40455b17eb311abca5",
+      "bytes": 13846
+    },
+    {
+      "path": "data_validation_revision/biological_revision/AUTHOR_REFERENCE/figure_sources/Figure6/tables/Figure6D_positive_observations.tsv",
+      "sha256": "4f77a6625e8e3d1abb88ef08bc243cdbf20fd3d4696f8740ed8ae983d7fb9cb5",
+      "bytes": 38467
+    },
+    {
+      "path": "data_validation_revision/biological_revision/AUTHOR_REFERENCE/figure_sources/Figure6/tables/Figure6D_protein_predicted_label_conditional_trend.tsv",
+      "sha256": "c69d89fcb489aa73d5d06c672c03a1767de27425f5c17fbc16f66253cd05c302",
+      "bytes": 13884
+    },
+    {
+      "path": "data_validation_revision/inputs/AMR_corrected_records.tsv",
+      "sha256": "6176a6d97c681a0b6a90428cd194a4ce990e86070cebf72d3529149fdcc1a948",
+      "bytes": 41529
+    },
+    {
+      "path": "data_validation_revision/inputs/AMR_source_calls.tsv",
+      "sha256": "d9d36ba9ab0af73911392c28f9d1f5a0f3f7917e87a255376c86bd2f3c2d387c",
+      "bytes": 25773
+    },
+    {
+      "path": "data_validation_revision/inputs/CDS_TMM_CPM.tsv",
+      "sha256": "3a13485cbd64eb62ff6bd697e95b898439ac1c47e532024c54610460b2aeaf6f",
+      "bytes": 14868199
+    },
+    {
+      "path": "data_validation_revision/inputs/CDS_log2_CPM_plus1.tsv",
+      "sha256": "234a8abff0dc87068356401d1d140de5f112d6066c616272e6d2821c33ac93f0",
+      "bytes": 14820643
+    },
+    {
+      "path": "data_validation_revision/inputs/CDS_raw_counts.tsv",
+      "sha256": "be22ea3c371f59636a0def0b0ea5ca18028e90ac6d0cf19f2d53d3b7c74969a2",
+      "bytes": 6552921
+    },
+    {
+      "path": "data_validation_revision/inputs/Figure4_plotted_tables/Panel_A_plotted_observations.tsv",
+      "sha256": "eae1824ff0546283727214dab77837c57e3c83ead0a1c4c4cb311c3de497912a",
+      "bytes": 189370
+    },
+    {
+      "path": "data_validation_revision/inputs/Figure4_plotted_tables/Panel_B_plotted_observations.tsv",
+      "sha256": "8b74120d57d9810912f345fdb56d8c2b548dbce90f54321daaad2d0ec787bb15",
+      "bytes": 325497
+    },
+    {
+      "path": "data_validation_revision/inputs/Figure4_plotted_tables/Panel_C_family_totals.tsv",
+      "sha256": "89c1c3f86110e1ff4237c6c168ea3b9d4d6d6fba229d765740b9d7c81ccf7c21",
+      "bytes": 174
+    },
+    {
+      "path": "data_validation_revision/inputs/Figure4_plotted_tables/Panel_C_plotted_counts.tsv",
+      "sha256": "131119769c201de6036b5d533362380e0d3d2334e6a082d0eedc010bfc351d85",
+      "bytes": 927
+    },
+    {
+      "path": "data_validation_revision/inputs/Figure6D_approved_model_statistics.tsv",
+      "sha256": "6e3c9e4a8849bb7189742d4e8db6009f53f6d9726fe4a6cd47750acc3d48c546",
+      "bytes": 1322
+    },
+    {
+      "path": "data_validation_revision/inputs/Figure6D_approved_positive_observations.tsv",
+      "sha256": "4f77a6625e8e3d1abb88ef08bc243cdbf20fd3d4696f8740ed8ae983d7fb9cb5",
+      "bytes": 38467
+    },
+    {
+      "path": "data_validation_revision/inputs/corrected_codetected_ids.txt",
+      "sha256": "fbab2099ff9315fc6f30aa30f166dab6e9e8077d517f4a0222d8023e394a7a5d",
+      "bytes": 21850
+    },
+    {
+      "path": "data_validation_revision/inputs/defense_corrected_loci.tsv",
+      "sha256": "f03e239df4ec416e2fd8d05c00ef201b411f2c1b48bdd783f39d14889bde9489",
+      "bytes": 37685
+    },
+    {
+      "path": "data_validation_revision/inputs/eggNOG_annotations.tsv",
+      "sha256": "a2fa5ae1f0f124895eb4bc7aa7442c79cf014880058c6ec10be788e649e691e6",
+      "bytes": 11083257
+    },
+    {
+      "path": "data_validation_revision/inputs/library_crosswalk.tsv",
+      "sha256": "f519becf93e797919ae9904b5582c9f7e6a0c5541a49a70fabd49685c992b479",
+      "bytes": 18774
+    },
+    {
+      "path": "data_validation_revision/inputs/merged_tpm_pharokka_tax.tsv",
+      "sha256": "c3ca8566a2eb139c6293f97135d5fbb4c1ab558bf33bcc46a7ee28bf8fdf845b",
+      "bytes": 22476618
+    },
+    {
+      "path": "data_validation_revision/inputs/original_codetected_ids.txt",
+      "sha256": "394083ddb2530ee51f20d83d340b7857f784eafcd8e27cab17a5c9b2507265eb",
+      "bytes": 56535
+    },
+    {
+      "path": "data_validation_revision/inputs/original_network_taxonomy.tsv",
+      "sha256": "3234bf8d5ef36102eb2ad026ac09cc19a2100f110e22d9a8f4d7e703684a78b9",
+      "bytes": 966546
+    },
+    {
+      "path": "data_validation_revision/inputs/representatives.fna",
+      "sha256": "9fc145de77c4da503dfee201b1255868d06a90ccc7f15c5b9fc6925c792a4f32",
+      "bytes": 28493977
+    },
+    {
+      "path": "data_validation_revision/inputs/retained_vOTU_counts.tsv",
+      "sha256": "1a3e568e1693e007992aaced0c8781195e2a710be18d77f8ad29ad69ce02870d",
+      "bytes": 1000054
+    },
+    {
+      "path": "data_validation_revision/inputs/sequence_features_and_groups.tsv",
+      "sha256": "9301b7c583878c9839cc282f75d2d33330dd5a5155265bfbd76e3f5fcab0235b",
+      "bytes": 2247762
+    },
+    {
+      "path": "data_validation_revision/inputs/tidy_all_sequences_with_translocated.tsv",
+      "sha256": "421a3e6624a67193eb169028cc56089fc5e0b0caf9ac1dd98c44f330686d5eac",
+      "bytes": 3674593
+    },
+    {
+      "path": "data_validation_revision/inputs/vOTU_TMM_CPM.tsv",
+      "sha256": "bb02cb320c7a3b7bae3b03bc2c893f1354b26254e8273ebb12f1949d4d40484b",
+      "bytes": 2797281
+    },
+    {
+      "path": "data_validation_revision/inputs/vOTU_reps_defense_finder_genes.tsv",
+      "sha256": "7b0820a4f6df5a8e013b2db69be495cc3d5fe7f4c6ac2df1645353af094d2d6d",
+      "bytes": 44718
+    },
+    {
+      "path": "data_validation_revision/tables/Figure5A_alluvial_counts.tsv",
+      "sha256": "c9b746eca8ecb9547e46c40435416417d64295d045d0d7d026dda8124f44e97a",
+      "bytes": 122
+    },
+    {
+      "path": "data_validation_revision/tables/Figure5A_observations.tsv",
+      "sha256": "d940df5510acb85a9d519bd26d90674d8b7baa09c7851b026a9e3fbe6ef344d2",
+      "bytes": 261926
+    },
+    {
+      "path": "data_validation_revision/tables/Figure5A_paired_tests.tsv",
+      "sha256": "eb7b54afbfb187586b3d83c1392d8dd24af4fff6e1ecc712ff15028bd7def951",
+      "bytes": 1863
+    },
+    {
+      "path": "data_validation_revision/tables/Figure5A_participant_medians.tsv",
+      "sha256": "10a14481a9f5af41c92094b129e183e17428675673d56f509f2880087cc705e5",
+      "bytes": 19084
+    },
+    {
+      "path": "data_validation_revision/tables/Figure5B_CDS_pathway_membership.tsv",
+      "sha256": "5df63492d078532b6ba947f18bb762dae996d4d5cbae1b457abfc6a0ccea2bc1",
+      "bytes": 454830
+    },
+    {
+      "path": "data_validation_revision/tables/Figure5B_annotation_coverage.tsv",
+      "sha256": "542d28b93e3d4bbc65f6a68d8a5b3dd33cb180c78abe29a6e1a27163045e6874",
+      "bytes": 2873194
+    },
+    {
+      "path": "data_validation_revision/tables/Figure5B_column_metadata.tsv",
+      "sha256": "d8b50eb6e4314ef0fc711d7e95c1a1068e01f74e43c7df6b8e21579ec6ed4139",
+      "bytes": 269
+    },
+    {
+      "path": "data_validation_revision/tables/Figure5B_mean_CPM.tsv",
+      "sha256": "acf2fb9e140070463010c74a634e79d91243e491ba790dd0afef5d8d5e296904",
+      "bytes": 13967
+    },
+    {
+      "path": "data_validation_revision/tables/Figure5B_pathway_display_selection.tsv",
+      "sha256": "6b1b4037e414a28f4cd8f2189479352991baecbf430d1863c09fe15e74cc57f6",
+      "bytes": 6890
+    },
+    {
+      "path": "data_validation_revision/tables/Figure5B_row_metadata.tsv",
+      "sha256": "040345a71c5615e4d4acfc6224744ab850af4e587202098391453f30a987af12",
+      "bytes": 2156
+    },
+    {
+      "path": "data_validation_revision/tables/Figure5B_row_zscore.tsv",
+      "sha256": "155abc01dda5e601e7d6f853ac06d0442bbd0b2d75c73ab8d3ae4ceddefdf632",
+      "bytes": 40009
+    },
+    {
+      "path": "data_validation_revision/tables/Figure5C_AMR_source_calls.tsv",
+      "sha256": "e3e8d206cea8c1d8fd6b008c1516a67346284b6fc27edcb2138a8d18beb0775d",
+      "bytes": 12599
+    },
+    {
+      "path": "data_validation_revision/tables/Figure5C_AMR_subclass_counts.tsv",
+      "sha256": "c64fd5740d4367f8d2e299e56565cc07ee8d6b4e402b5e0529ddfcda85543df2",
+      "bytes": 136
+    },
+    {
+      "path": "data_validation_revision/tables/Figure5C_defense_activity_counts.tsv",
+      "sha256": "5949df34dcf68bacdd393cdeaeccd0f793e16d15f0c8704924dadd73d0dddf8e",
+      "bytes": 49
+    },
+    {
+      "path": "data_validation_revision/tables/Figure5C_defense_loci.tsv",
+      "sha256": "2d21b55cccae07bde0f3ba3c23d531bec5de4100b3bcd3412ccfb5e638d5912a",
+      "bytes": 7482
+    },
+    {
+      "path": "data_validation_revision/tables/Figure5C_defense_type_counts.tsv",
+      "sha256": "ca60f8df472e035f2a531de4c286fd5da1c5fd957f5da9ad758767978556d461",
+      "bytes": 188
+    },
+    {
+      "path": "data_validation_revision/tables/Figure5_CDS_annotation_audit.tsv",
+      "sha256": "1703f0c2084f54b3bd92204a68f0ffae1a31ead851e068decbfd3477a716375b",
+      "bytes": 3537486
+    },
+    {
+      "path": "data_validation_revision/tables/Figure5_summary.json",
+      "sha256": "83744f0d81d8c16a3505bd1ab73e1f870f34669c5ca27a4c9fe665fbb743b9dc",
+      "bytes": 1154
+    },
+    {
+      "path": "data_validation_revision/tables/Figure6D_DNA_detection_audit.tsv",
+      "sha256": "e343c0ac063f43ff521a2c597b3f0e504678f8d02ad0cb2bc299c0ef55d2d8d4",
+      "bytes": 40605
+    },
+    {
+      "path": "data_validation_revision/tables/Figure6D_both_DNA_nondetected.tsv",
+      "sha256": "cdca77d27f99792c087e392c259c3139c03da3f43b93032610c9435154d52375",
+      "bytes": 5797
+    },
+    {
+      "path": "data_validation_revision/tables/Figure6D_sensitivity_statistics.tsv",
+      "sha256": "74b815a751b4d3e3fed0bf8eceb425f4c8381d3713bdb61521c5feff407bc65c",
+      "bytes": 3227
+    },
+    {
+      "path": "data_validation_revision/tables/Figure7BC_plotted_features.tsv",
+      "sha256": "7a7c27e646d053ce586712e6e9b9c19688740e30e1e54b8d2dea30ab307b48c5",
+      "bytes": 733401
+    },
+    {
+      "path": "data_validation_revision/tables/Figure7B_off_scale_points.tsv",
+      "sha256": "df06456e6eae635c9b490d901b8a0b796ef35fec02db081039f6ade1c56a4c73",
+      "bytes": 3961
+    },
+    {
+      "path": "data_validation_revision/tables/Figure7D_family_counts.tsv",
+      "sha256": "64f68f4d29cfe86ab59e3f04f10b1780a29a6c3c2b4bd8af5692dee37d860f9e",
+      "bytes": 422
+    },
+    {
+      "path": "data_validation_revision/tables/Figure7_all_sequence_features.tsv",
+      "sha256": "4d7e70a6cc3ed47d701b791e9e73e397245a321e5a8027788b936e244ffcacff",
+      "bytes": 799601
+    },
+    {
+      "path": "data_validation_revision/tables/Figure7_complete_network_tests.tsv.gz",
+      "sha256": "20c5a38216e0003d939fc6b0cc2fd299693ac8bc339a547ec6570d79c8581b89",
+      "bytes": 1591564
+    },
+    {
+      "path": "data_validation_revision/tables/Figure7_network_enrichment.tsv",
+      "sha256": "3642327b461b79090057782875fb0eca0d599bd64d7932674b57abb16f0f5e5a",
+      "bytes": 1297358
+    },
+    {
+      "path": "data_validation_revision/tables/Figure7_qualifying_edges.tsv",
+      "sha256": "1491c043c7624635a9a15fd311b3b68e04e9834f2ff05c2d8bb42e9cb7ffc94b",
+      "bytes": 58
+    },
+    {
+      "path": "data_validation_revision/tables/Figure7_summary.json",
+      "sha256": "7e488d9c2a9a4be2bd2b41d676128c379dd4ae8ea52a1e62b75bde2c4cae2086",
+      "bytes": 1074
+    },
+    {
+      "path": "data_validation_revision/tables/FigureS13_phage_host_norm2_coefficients.tsv",
+      "sha256": "3a4dbab4efca3837458484e2385875d0a5634f6408b9c8b9167c27428d5d69b0",
+      "bytes": 1457
+    },
+    {
+      "path": "data_validation_revision/tables/FigureS13_phage_host_norm2_covariance.tsv",
+      "sha256": "08f94ce192ad3041a7c4607ba1a632492785871eee7ae4411001a2698d795234",
+      "bytes": 26632
+    },
+    {
+      "path": "data_validation_revision/tables/FigureS13_phage_host_norm2_observations.tsv",
+      "sha256": "d3e66504e3b476b8efdc91c607717454785b8b34079822100d0d293709547913",
+      "bytes": 16191
+    },
+    {
+      "path": "data_validation_revision/tables/FigureS13_phage_host_norm2_trend.tsv",
+      "sha256": "275cc43b46ced407ec49bb866d5146cc6ae354c4a445d2c7dc7c312dfa5b9757",
+      "bytes": 18365
+    },
+    {
+      "path": "data_validation_revision/tables/FigureS13_phage_predicted_lifecycle_coefficients.tsv",
+      "sha256": "363db1fa500647354ebe670dda63557911974aa67516f66ce3e770dbef5da90f",
+      "bytes": 101
+    },
+    {
+      "path": "data_validation_revision/tables/FigureS13_phage_predicted_lifecycle_covariance.tsv",
+      "sha256": "efa0389403a98edddcafcb316414286853ffa5d7459e7a2a53fe938e65495fbc",
+      "bytes": 187
+    },
+    {
+      "path": "data_validation_revision/tables/FigureS13_phage_predicted_lifecycle_observations.tsv",
+      "sha256": "ab89df19ed99d84639afb220f5c4aeabea874185300e3f6e7e9fe9e68a3cbf12",
+      "bytes": 7875
+    },
+    {
+      "path": "data_validation_revision/tables/FigureS13_phage_predicted_lifecycle_trend.tsv",
+      "sha256": "b7ad0283bcb72b87bcab1a0ad81a5665cc2004c56673f2ed7792272bf9ed6695",
+      "bytes": 18407
+    },
+    {
+      "path": "data_validation_revision/tables/FigureS13_protein_predicted_label_coefficients.tsv",
+      "sha256": "509b6f4cc40e644e5c48a59dd1f7b99a3cd2bdde9f5f4b282f1c40f1325982c0",
+      "bytes": 329
+    },
+    {
+      "path": "data_validation_revision/tables/FigureS13_protein_predicted_label_covariance.tsv",
+      "sha256": "efff0f9e8cb8cf0d79bcc513be25be106c3bc16d560769ea3578fbe1a5bb3d7d",
+      "bytes": 2378
+    },
+    {
+      "path": "data_validation_revision/tables/FigureS13_protein_predicted_label_observations.tsv",
+      "sha256": "f405e26ee3804b87dfcb9b39b59e6c358bbb2fbd2c1d8f70819d408e02fc4ba4",
+      "bytes": 16778
+    },
+    {
+      "path": "data_validation_revision/tables/FigureS13_protein_predicted_label_trend.tsv",
+      "sha256": "19edd031728e9d80e81633927d0bde68f29f41d1b6f0b1456b2b5a46520861c5",
+      "bytes": 18451
+    },
+    {
+      "path": "figure_revision/inputs/artwork/Figure_1.webp",
+      "sha256": "23c304baa3fc35159f10713c8c6a9edd2bbe6d4622ef29d3b5351987df874c95",
+      "bytes": 693918
+    },
+    {
+      "path": "figure_revision/inputs/artwork/Figure_2.webp",
+      "sha256": "a256f8c373553c7ca48940c05eb2dc2e454b355f9d2741118a864c7b8130c360",
+      "bytes": 159642
+    },
+    {
+      "path": "figure_revision/inputs/baseline/Figure3_reported_means.csv",
+      "sha256": "56d54023e0c08be09cb90229e5ffb7ed3a42f95579fa66bed032f0f6f62aee7d",
+      "bytes": 139
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_1.eps",
+      "sha256": "be68a2a7eb53efc59ee583e0d03b7854bf87c8b297a704737fbf7b731743a0ff",
+      "bytes": 1738193
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_1.pdf",
+      "sha256": "72cf40342c9be01479f394ab27435ab0bd54770e72d2cc02d4cadd68e519f69c",
+      "bytes": 1412047
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_1.png",
+      "sha256": "06d7b7d4c290d6f6d8af78407803b95627af37cc36194026b400422f1be4a4f5",
+      "bytes": 1047683
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_2.eps",
+      "sha256": "8887d880b356116cf4c695011e016faa36cf74827ec313024291fbd19e6b9050",
+      "bytes": 258314
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_2.pdf",
+      "sha256": "f1ad39362c9694d7783107080bb57c5530673ba555f96985f4673d1a958207b5",
+      "bytes": 247374
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_2.png",
+      "sha256": "abcf8248ec61a39457497279a346ab5f34387a0d3cdc980d7911ec7108cb8aa0",
+      "bytes": 474951
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_3.eps",
+      "sha256": "dbc8e393804d34a779135542d44dbe444883daf473f04ecfbc89d1ea6e3ee614",
+      "bytes": 59620
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_3.pdf",
+      "sha256": "1093786a257fd5f6791a7dae5ab8fe3ba42e49c6206cd45ef3ff5d157ca8ead7",
+      "bytes": 19260
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_3.png",
+      "sha256": "18445fe8e69f1bada2d8463743b1f9c9e0805eff8c8608457ead5887865319d9",
+      "bytes": 222707
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_4.eps",
+      "sha256": "0755a5ed0b5295596496e5f1c21b278cbc192f9718f25bc01d3a10dd317575a2",
+      "bytes": 1063124
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_4.pdf",
+      "sha256": "b06f85479fbf9e548fd5770b6cd16394a881b5c650a05737c0b67eaf822d1878",
+      "bytes": 322615
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_4.png",
+      "sha256": "5c716980391a58d8748dd1d02c4fc66e29073922890d29086183e771fba3dbda",
+      "bytes": 974571
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_5.eps",
+      "sha256": "0d86a91de55a1a909502611cf1a6db5d12713e16b10eae208a93bc9fb3d092ba",
+      "bytes": 2132122
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_5.pdf",
+      "sha256": "89dce6f84a8600ef130cd2691b5058b172e5886de464ed49eeb4c0b5dfe49296",
+      "bytes": 614189
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_5.png",
+      "sha256": "aa978df2241d167801bdfd736900517ba5d3aba2d6225fc929a6fc79f0d2582e",
+      "bytes": 1968599
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_6.eps",
+      "sha256": "dc8ed43832ec91c23d729e5e648a735877f921b2e64ada843f4f458e41b730f3",
+      "bytes": 1383809
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_6.pdf",
+      "sha256": "3904ec2d8a684eebdd8ba4e6a8ae5de7f4c7e5e2e898009f1e6d76592ea08b4b",
+      "bytes": 86348
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_6.png",
+      "sha256": "08e06064afbb54897da4b71e174657ba722c7d80590775e930b3c99054007382",
+      "bytes": 1314174
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_7.eps",
+      "sha256": "02257c260f82c70980bfd6ec6a0d7d391024d7da4f37c2f5b535a300136306b4",
+      "bytes": 2926540
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_7.pdf",
+      "sha256": "8bbc6518a7be478731609e4c9967a5ce68c7aa992b742453da4d1ef091227414",
+      "bytes": 299575
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_7.png",
+      "sha256": "f5db6f532355b3a921e555d1d60e04f3e568d0a2dbbcae06be35c77d7a09f70f",
+      "bytes": 2419773
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_8.eps",
+      "sha256": "dfee99f49a3d6b3fb707fb45cd3e9a3bc2a9bc8a6cb6a4ca7dccb792b1d10f3e",
+      "bytes": 2871733
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_8.pdf",
+      "sha256": "87b2ea961fd4bb650e3295623e75eb7cff92ae7d078b40fab1b7828b67804325",
+      "bytes": 2557515
+    },
+    {
+      "path": "figure_revision/inputs/baseline/main/Figure_8.png",
+      "sha256": "f4552ad7429c007e5cf1e66e451274e49a433b283e14b0fa847da028580fd2be",
+      "bytes": 3326496
+    },
+    {
+      "path": "figure_revision/inputs/baseline/supplementary/Figure_S1.png",
+      "sha256": "0323c3dbd17272bc79338c6ae19cbe47da45d789f89de7df5b58015f21656cc6",
+      "bytes": 115963
+    },
+    {
+      "path": "figure_revision/inputs/baseline/supplementary/Figure_S10.png",
+      "sha256": "414917b3bc06b0603d04829319b962e0e490c8be76df2352b7c6db51077d07bf",
+      "bytes": 489507
+    },
+    {
+      "path": "figure_revision/inputs/baseline/supplementary/Figure_S11.png",
+      "sha256": "9af772409901276b085088ae8568e46d955b8faeb171954dd942abb98a9e2761",
+      "bytes": 308147
+    },
+    {
+      "path": "figure_revision/inputs/baseline/supplementary/Figure_S12.png",
+      "sha256": "5d50bde51cb51f63392c9e027e90f263480aee7060b1a5d0ef3e7751198261b5",
+      "bytes": 383779
+    },
+    {
+      "path": "figure_revision/inputs/baseline/supplementary/Figure_S13.png",
+      "sha256": "424df8041f7de2c1dd9050ed7241501d3ad616d1e814bd49b4c05e1af5674d54",
+      "bytes": 459282
+    },
+    {
+      "path": "figure_revision/inputs/baseline/supplementary/Figure_S2.png",
+      "sha256": "0353c708dae14592549a91aeb9060f02cf802ef4cae22483613be46ed1e6ae21",
+      "bytes": 318185
+    },
+    {
+      "path": "figure_revision/inputs/baseline/supplementary/Figure_S3.png",
+      "sha256": "2e801dc1e357046a989a87d63af8d76766d94cf14a8057fc1d5e8df083f01a24",
+      "bytes": 218519
+    },
+    {
+      "path": "figure_revision/inputs/baseline/supplementary/Figure_S4.png",
+      "sha256": "fcb097995b0e538a1b37ce491530a2817487e3bd080422a245d8f3a6936efacb",
+      "bytes": 236578
+    },
+    {
+      "path": "figure_revision/inputs/baseline/supplementary/Figure_S5.png",
+      "sha256": "20cd61e26680d1aa92878eb0bdc3f9fae14876d74eafb6a40b787bc53de63b2f",
+      "bytes": 381494
+    },
+    {
+      "path": "figure_revision/inputs/baseline/supplementary/Figure_S6.png",
+      "sha256": "9a6f0b01094bf6f532912908a917568bfc99e8de616a10e3a04d5d578baf7753",
+      "bytes": 388771
+    },
+    {
+      "path": "figure_revision/inputs/baseline/supplementary/Figure_S7.png",
+      "sha256": "0450224a9cf5f639a169dc31d10640bc0d5fd0559b7460436f75cb17debd2057",
+      "bytes": 158610
+    },
+    {
+      "path": "figure_revision/inputs/baseline/supplementary/Figure_S8.png",
+      "sha256": "7c4144070d5403b7502537713b6c041ea54199a29cb205f005d44e341e498f82",
+      "bytes": 234103
+    },
+    {
+      "path": "figure_revision/inputs/baseline/supplementary/Figure_S9.png",
+      "sha256": "604d615d61b2cb360e2ce2c5f4f4e48cb62807216ead5338346d67237bf34d7a",
+      "bytes": 327638
+    },
+    {
+      "path": "figure_revision/inputs/controls/background_representation.tsv.gz",
+      "sha256": "e953210b1d1e69dd2b3012c57361cc1317ffc4b5fab356998b60ba32395f3cac",
+      "bytes": 3550674
+    },
+    {
+      "path": "figure_revision/inputs/controls/candidate_enrichments.tsv",
+      "sha256": "737a6ee56ff3328261e10cce65559bbc4375368c84dd2066bf14b9f4bfabd6fa",
+      "bytes": 56832
+    },
+    {
+      "path": "figure_revision/inputs/controls/enrichment_sensitivity.tsv",
+      "sha256": "47a3040cd50e3af214bf80b501546a5538d94bfb800ed7904653b3a2ca1089e8",
+      "bytes": 3124
+    },
+    {
+      "path": "figure_revision/inputs/controls/heldout_input_calibration.tsv",
+      "sha256": "a2d40d7b7d9f626483a4a28503e5d6e80abb397cc274e462fdfb00475123b225",
+      "bytes": 12282
+    },
+    {
+      "path": "figure_revision/inputs/controls/library_qc.tsv",
+      "sha256": "f790f1de2bc2a5d21d5c08ff4cfa1064af1e56db5ebeb6eb745cdb42c05bf3ed",
+      "bytes": 39412
+    },
+    {
+      "path": "figure_revision/inputs/controls/mapped_input_support.tsv",
+      "sha256": "522f7d483e831196f2b657fbb278ac50ebb3a50cdfdbeec08031680c35397ddd",
+      "bytes": 152
+    },
+    {
+      "path": "figure_revision/inputs/controls/overlap_attrition.tsv",
+      "sha256": "6678bf6ee666e0dbd60dfe7517b58c561bc692ddcc12657acdd0b363771059fe",
+      "bytes": 498
+    },
+    {
+      "path": "figure_revision/inputs/controls/participant_flow.tsv",
+      "sha256": "f1ab45fdeb01d544abe2dc32402fba3718ab912e81f45100524b15e5fb7f5be7",
+      "bytes": 1043
+    },
+    {
+      "path": "figure_revision/inputs/controls/summary.json",
+      "sha256": "d8faa97b5a47ce3d8e0b9103efd550f691243580625a6671cddf8a06508e579c",
+      "bytes": 1291
+    },
+    {
+      "path": "figure_revision/inputs/figure5/Figure5A_alluvial_counts.tsv",
+      "sha256": "c9b746eca8ecb9547e46c40435416417d64295d045d0d7d026dda8124f44e97a",
+      "bytes": 122
+    },
+    {
+      "path": "figure_revision/inputs/figure5/Figure5A_observations.tsv",
+      "sha256": "d940df5510acb85a9d519bd26d90674d8b7baa09c7851b026a9e3fbe6ef344d2",
+      "bytes": 261926
+    },
+    {
+      "path": "figure_revision/inputs/figure5/Figure5A_paired_tests.tsv",
+      "sha256": "eb7b54afbfb187586b3d83c1392d8dd24af4fff6e1ecc712ff15028bd7def951",
+      "bytes": 1863
+    },
+    {
+      "path": "figure_revision/inputs/figure5/Figure5A_participant_medians.tsv",
+      "sha256": "10a14481a9f5af41c92094b129e183e17428675673d56f509f2880087cc705e5",
+      "bytes": 19084
+    },
+    {
+      "path": "figure_revision/inputs/figure5/Figure5B_CDS_pathway_membership.tsv",
+      "sha256": "5df63492d078532b6ba947f18bb762dae996d4d5cbae1b457abfc6a0ccea2bc1",
+      "bytes": 454830
+    },
+    {
+      "path": "figure_revision/inputs/figure5/Figure5B_annotation_coverage.tsv",
+      "sha256": "542d28b93e3d4bbc65f6a68d8a5b3dd33cb180c78abe29a6e1a27163045e6874",
+      "bytes": 2873194
+    },
+    {
+      "path": "figure_revision/inputs/figure5/Figure5B_column_metadata.tsv",
+      "sha256": "d8b50eb6e4314ef0fc711d7e95c1a1068e01f74e43c7df6b8e21579ec6ed4139",
+      "bytes": 269
+    },
+    {
+      "path": "figure_revision/inputs/figure5/Figure5B_mean_CPM.tsv",
+      "sha256": "acf2fb9e140070463010c74a634e79d91243e491ba790dd0afef5d8d5e296904",
+      "bytes": 13967
+    },
+    {
+      "path": "figure_revision/inputs/figure5/Figure5B_pathway_display_selection.tsv",
+      "sha256": "6b1b4037e414a28f4cd8f2189479352991baecbf430d1863c09fe15e74cc57f6",
+      "bytes": 6890
+    },
+    {
+      "path": "figure_revision/inputs/figure5/Figure5B_row_metadata.tsv",
+      "sha256": "040345a71c5615e4d4acfc6224744ab850af4e587202098391453f30a987af12",
+      "bytes": 2156
+    },
+    {
+      "path": "figure_revision/inputs/figure5/Figure5B_row_zscore.tsv",
+      "sha256": "155abc01dda5e601e7d6f853ac06d0442bbd0b2d75c73ab8d3ae4ceddefdf632",
+      "bytes": 40009
+    },
+    {
+      "path": "figure_revision/inputs/figure5/Figure5C_AMR_source_calls.tsv",
+      "sha256": "e3e8d206cea8c1d8fd6b008c1516a67346284b6fc27edcb2138a8d18beb0775d",
+      "bytes": 12599
+    },
+    {
+      "path": "figure_revision/inputs/figure5/Figure5C_AMR_subclass_counts.tsv",
+      "sha256": "c64fd5740d4367f8d2e299e56565cc07ee8d6b4e402b5e0529ddfcda85543df2",
+      "bytes": 136
+    },
+    {
+      "path": "figure_revision/inputs/figure5/Figure5C_defense_activity_counts.tsv",
+      "sha256": "5949df34dcf68bacdd393cdeaeccd0f793e16d15f0c8704924dadd73d0dddf8e",
+      "bytes": 49
+    },
+    {
+      "path": "figure_revision/inputs/figure5/Figure5C_defense_loci.tsv",
+      "sha256": "2d21b55cccae07bde0f3ba3c23d531bec5de4100b3bcd3412ccfb5e638d5912a",
+      "bytes": 7482
+    },
+    {
+      "path": "figure_revision/inputs/figure5/Figure5C_defense_type_counts.tsv",
+      "sha256": "ca60f8df472e035f2a531de4c286fd5da1c5fd957f5da9ad758767978556d461",
+      "bytes": 188
+    },
+    {
+      "path": "figure_revision/inputs/figure5/Figure5_CDS_annotation_audit.tsv",
+      "sha256": "1703f0c2084f54b3bd92204a68f0ffae1a31ead851e068decbfd3477a716375b",
+      "bytes": 3537486
+    },
+    {
+      "path": "figure_revision/inputs/figure5/panel_B.pdf",
+      "sha256": "f43e9e2d68eac00ca4c3e618b4172c21f85de7151a8edd4e6effb90ef96f3301",
+      "bytes": 50102
+    },
+    {
+      "path": "figure_revision/inputs/figure5/panel_B.png",
+      "sha256": "d523f031b5c27ecf71055e68f31b1a66d7b3827b4352ca7de6abf1255e3e7421",
+      "bytes": 1031683
+    },
+    {
+      "path": "figure_revision/inputs/figure5/panel_B.svg",
+      "sha256": "4601e1fe35cc85d2c06b31bf4ce127ba433843bd57d94ed4d0093a8449f590f4",
+      "bytes": 88841
+    },
+    {
+      "path": "figure_revision/inputs/figure6/Figure6A_protein_description_sets.tsv",
+      "sha256": "73501f5ee021bcaeaa363560c4021c6fe6c196fc13de31e5bc7b037404d1eea3",
+      "bytes": 6908
+    },
+    {
+      "path": "figure_revision/inputs/figure6/Figure6B_protein_group_scatter.tsv",
+      "sha256": "99724eeb3e11e169c002130ffab58d2f841a2770ba61419ba2423cb8b603c1b1",
+      "bytes": 3559
+    },
+    {
+      "path": "figure_revision/inputs/figure6/Figure6C_Family_row_zscore.tsv",
+      "sha256": "00a55b0fcaf5f9e340371c46237312f47c185ebac64ba9114432f4fa7a584e56",
+      "bytes": 3697
+    },
+    {
+      "path": "figure_revision/inputs/figure6/Figure6C_phage_predicted_lifecycle_row_zscore.tsv",
+      "sha256": "2eeff198271f599ae44e75d32f54e0d34863f88f32d937faf87466956dbe6462",
+      "bytes": 787
+    },
+    {
+      "path": "figure_revision/inputs/figure6/Figure6D_conditional_model_statistics.tsv",
+      "sha256": "6e3c9e4a8849bb7189742d4e8db6009f53f6d9726fe4a6cd47750acc3d48c546",
+      "bytes": 1322
+    },
+    {
+      "path": "figure_revision/inputs/figure6/Figure6D_phage_host_norm2_conditional_trend.tsv",
+      "sha256": "ce08fc35d63d6c009f1d8224ce487978bad92bd44c18eba0bcc1b295c13ed200",
+      "bytes": 13869
+    },
+    {
+      "path": "figure_revision/inputs/figure6/Figure6D_phage_predicted_lifecycle_conditional_trend.tsv",
+      "sha256": "8b2858059b509627697641cff2136ec7898ae2f17ca20d40455b17eb311abca5",
+      "bytes": 13846
+    },
+    {
+      "path": "figure_revision/inputs/figure6/Figure6D_positive_observations.tsv",
+      "sha256": "4f77a6625e8e3d1abb88ef08bc243cdbf20fd3d4696f8740ed8ae983d7fb9cb5",
+      "bytes": 38467
+    },
+    {
+      "path": "figure_revision/inputs/figure6/Figure6D_protein_predicted_label_conditional_trend.tsv",
+      "sha256": "c69d89fcb489aa73d5d06c672c03a1767de27425f5c17fbc16f66253cd05c302",
+      "bytes": 13884
+    },
+    {
+      "path": "figure_revision/inputs/figure7/Figure7BC_plotted_features.tsv",
+      "sha256": "7a7c27e646d053ce586712e6e9b9c19688740e30e1e54b8d2dea30ab307b48c5",
+      "bytes": 733401
+    },
+    {
+      "path": "figure_revision/inputs/figure7/Figure7B_off_scale_points.tsv",
+      "sha256": "df06456e6eae635c9b490d901b8a0b796ef35fec02db081039f6ade1c56a4c73",
+      "bytes": 3961
+    },
+    {
+      "path": "figure_revision/inputs/figure7/Figure7D_family_counts.tsv",
+      "sha256": "64f68f4d29cfe86ab59e3f04f10b1780a29a6c3c2b4bd8af5692dee37d860f9e",
+      "bytes": 422
+    },
+    {
+      "path": "figure_revision/inputs/figure7/Figure7_complete_network_tests.tsv.gz",
+      "sha256": "20c5a38216e0003d939fc6b0cc2fd299693ac8bc339a547ec6570d79c8581b89",
+      "bytes": 1591564
+    },
+    {
+      "path": "figure_revision/inputs/figure7/Figure7_summary.json",
+      "sha256": "7e488d9c2a9a4be2bd2b41d676128c379dd4ae8ea52a1e62b75bde2c4cae2086",
+      "bytes": 1074
+    },
+    {
+      "path": "figure_revision/inputs/full_data/Figure6D_phage_host_norm2_trend.tsv",
+      "sha256": "18694acab07775e126ef38e4a36ef96a401cae0b4187a70782ab8358f6809f1d",
+      "bytes": 11116
+    },
+    {
+      "path": "figure_revision/inputs/full_data/Figure6D_phage_predicted_lifecycle_trend.tsv",
+      "sha256": "605a99c09e751e1b1b6825864983a203be45fcbe0417ffa875a16e0ad924a765",
+      "bytes": 11019
+    },
+    {
+      "path": "figure_revision/inputs/full_data/Figure6D_protein_predicted_label_trend.tsv",
+      "sha256": "e0949b09dfeca69714de04cf69adfab10fbe0a45cb26729f95712bac85680f09",
+      "bytes": 11094
+    },
+    {
+      "path": "figure_revision/inputs/full_data/model_statistics.tsv",
+      "sha256": "cf55e71a442ee184787e6397e559e478d0493f1e290b19025ab7184af0a10b66",
+      "bytes": 804
+    },
+    {
+      "path": "figure_revision/inputs/full_data/observations.tsv",
+      "sha256": "cca4dc73eb28bb7ca4a31518d5446ddd459a0da120e1f42554bfc8eaac6b4cb4",
+      "bytes": 139750
+    },
+    {
+      "path": "figure_revision/inputs/reference/Figure_7.pdf",
+      "sha256": "9d12a78eb4f5adc8f32b69194689f5d11af36be28f60865da62b5944b372f706",
+      "bytes": 315400
+    },
+    {
+      "path": "figure_revision/inputs/sensitivity/Figure6D_sensitivity_statistics.tsv",
+      "sha256": "74b815a751b4d3e3fed0bf8eceb425f4c8381d3713bdb61521c5feff407bc65c",
+      "bytes": 3227
+    },
+    {
+      "path": "figure_revision/inputs/sensitivity/FigureS13_phage_host_norm2_coefficients.tsv",
+      "sha256": "3a4dbab4efca3837458484e2385875d0a5634f6408b9c8b9167c27428d5d69b0",
+      "bytes": 1457
+    },
+    {
+      "path": "figure_revision/inputs/sensitivity/FigureS13_phage_host_norm2_covariance.tsv",
+      "sha256": "08f94ce192ad3041a7c4607ba1a632492785871eee7ae4411001a2698d795234",
+      "bytes": 26632
+    },
+    {
+      "path": "figure_revision/inputs/sensitivity/FigureS13_phage_host_norm2_observations.tsv",
+      "sha256": "d3e66504e3b476b8efdc91c607717454785b8b34079822100d0d293709547913",
+      "bytes": 16191
+    },
+    {
+      "path": "figure_revision/inputs/sensitivity/FigureS13_phage_host_norm2_trend.tsv",
+      "sha256": "275cc43b46ced407ec49bb866d5146cc6ae354c4a445d2c7dc7c312dfa5b9757",
+      "bytes": 18365
+    },
+    {
+      "path": "figure_revision/inputs/sensitivity/FigureS13_phage_predicted_lifecycle_coefficients.tsv",
+      "sha256": "363db1fa500647354ebe670dda63557911974aa67516f66ce3e770dbef5da90f",
+      "bytes": 101
+    },
+    {
+      "path": "figure_revision/inputs/sensitivity/FigureS13_phage_predicted_lifecycle_covariance.tsv",
+      "sha256": "efa0389403a98edddcafcb316414286853ffa5d7459e7a2a53fe938e65495fbc",
+      "bytes": 187
+    },
+    {
+      "path": "figure_revision/inputs/sensitivity/FigureS13_phage_predicted_lifecycle_observations.tsv",
+      "sha256": "ab89df19ed99d84639afb220f5c4aeabea874185300e3f6e7e9fe9e68a3cbf12",
+      "bytes": 7875
+    },
+    {
+      "path": "figure_revision/inputs/sensitivity/FigureS13_phage_predicted_lifecycle_trend.tsv",
+      "sha256": "b7ad0283bcb72b87bcab1a0ad81a5665cc2004c56673f2ed7792272bf9ed6695",
+      "bytes": 18407
+    },
+    {
+      "path": "figure_revision/inputs/sensitivity/FigureS13_protein_predicted_label_coefficients.tsv",
+      "sha256": "509b6f4cc40e644e5c48a59dd1f7b99a3cd2bdde9f5f4b282f1c40f1325982c0",
+      "bytes": 329
+    },
+    {
+      "path": "figure_revision/inputs/sensitivity/FigureS13_protein_predicted_label_covariance.tsv",
+      "sha256": "efff0f9e8cb8cf0d79bcc513be25be106c3bc16d560769ea3578fbe1a5bb3d7d",
+      "bytes": 2378
+    },
+    {
+      "path": "figure_revision/inputs/sensitivity/FigureS13_protein_predicted_label_observations.tsv",
+      "sha256": "f405e26ee3804b87dfcb9b39b59e6c358bbb2fbd2c1d8f70819d408e02fc4ba4",
+      "bytes": 16778
+    },
+    {
+      "path": "figure_revision/inputs/sensitivity/FigureS13_protein_predicted_label_trend.tsv",
+      "sha256": "19edd031728e9d80e81633927d0bde68f29f41d1b6f0b1456b2b5a46520861c5",
+      "bytes": 18451
+    },
+    {
+      "path": "figure_revision/validation/environment.json",
+      "sha256": "518bd4bab22438acb14e6578ec12882b3169b4c85d26a7b7074600037c440715",
+      "bytes": 462
+    },
+    {
+      "path": "figure_revision/validation/input_manifest.json",
+      "sha256": "d43601728e10b56a8c629b30cbbad73cd553adf07296e0df7497282f471bcd63",
+      "bytes": 35512
+    },
+    {
+      "path": "supplements/Supplementary_Table_S1_vOTU_matrices.xlsx",
+      "sha256": "de1fa1fc78381f1f678b66b43dcdbf15e71ce034d0409bcfb29d36818dd40832",
+      "bytes": 4988629
+    },
+    {
+      "path": "supplements/Supplementary_Table_S2_detection_sensitivity.xlsx",
+      "sha256": "cdb0fdb056f89ccd892866469ba5f10eafb83eef1d7a40415365de1a4bcd8692",
+      "bytes": 956223
+    },
+    {
+      "path": "supplements/Supplementary_Table_S3_candidate_annotations.xlsx",
+      "sha256": "50a66f12d9b29d1be2088a0f14cda18fca7fb6b2d9818ed2f0c618274adc4fd3",
+      "bytes": 2467034
+    },
+    {
+      "path": "supplements/Supplementary_Table_S4_PhageScan.xlsx",
+      "sha256": "9683a359c953285765bf1fdb6d52de3e8d1bf7376d13edbd70ed9bfe33602cf2",
+      "bytes": 392190
+    },
+    {
+      "path": "supplements/Supplementary_Table_S5_call_comparison.xlsx",
+      "sha256": "237f95c34216af8f1cbc4514ff66e641785f02423971ef7fec2505d884dd8be9",
+      "bytes": 402584
+    },
+    {
+      "path": "supplements/Supplementary_Table_S6_sequence_features.xlsx",
+      "sha256": "efdfec5050369d34a46d6db5476266bb6872b576f8133bb59b395a6e574f52c3",
+      "bytes": 7372792
+    }
+  ],
+  "files_count": 357,
+  "unique_objects": 251
+}

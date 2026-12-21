@@ -22,10 +22,12 @@ from pathlib import Path
 
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-OUT_DIR = SCRIPT_DIR / "rendered_font_revision" / "figure5"
-MERGED_ALL_SCAN_NAMES_PATH = Path("/Users/szymczaka/translokacja/vOTU/merged_tpm_pharokka_tax.tsv")
-TRANSCYTOSED_INTEGRATED_EGG_PATH = Path("/Users/szymczaka/translokacja/vOTU/transcytosed_integrated_egg.tsv")
-DEFENSE_PATH = Path("/Users/szymczaka/translokacja/vOTU/2026_manuskrypt/data_raw/vOTU_reps_defense_finder_genes.tsv")
+REVIEW_ROOT = SCRIPT_DIR.parent.parent
+OUT_DIR = REVIEW_ROOT / "review" / "Figure5_panels"
+TABLES = REVIEW_ROOT / "tables"
+MERGED_ALL_SCAN_NAMES_PATH = REVIEW_ROOT / "inputs/merged_tpm_pharokka_tax.tsv"
+TRANSCYTOSED_INTEGRATED_EGG_PATH = REVIEW_ROOT / "inputs/transcytosed_integrated_egg.tsv"
+DEFENSE_PATH = REVIEW_ROOT / "inputs/vOTU_reps_defense_finder_genes.tsv"
 
 
 def out_path(filename: str) -> str:
@@ -117,8 +119,8 @@ def load_defensefinder(def_path: str) -> pd.DataFrame:
 # PANEL A
 # ============================================================
 
-STATUS_TRANS = "Translocated"
-STATUS_NON   = "Only gut presence"
+STATUS_TRANS = "Both compartments"
+STATUS_NON   = "Mucosa only"
 
 CATEGORY_ORDER = ["Tail", "Capsid", "Baseplate", "Lysis", "Structural"]
 CATEGORY_MAP = {c: i for i, c in enumerate(CATEGORY_ORDER)}
@@ -146,97 +148,13 @@ def auto_category(name: str):
         return "Structural"
     return None
 
-def build_translocation_long_df(merged_all_scan_names: pd.DataFrame) -> pd.DataFrame:
-    df = merged_all_scan_names.copy()
+def build_translocation_long_df(merged_all_scan_names=None):
+    return pd.read_csv(TABLES / "Figure5A_observations.tsv", sep="\t")
 
-    serum_cols = [c for c in df.columns if c.endswith("_serum")]
-    intestine_cols = [c for c in df.columns if c.endswith("_intestine")]
-
-    serum_samples = sorted({c.split("_")[0] for c in serum_cols})
-    intestine_samples = sorted({c.split("_")[0] for c in intestine_cols})
-    shared_samples = sorted(set(serum_samples) & set(intestine_samples))
-
-    rows = []
-    for _, row in df.iterrows():
-        pg = row.get("protein_group", np.nan)
-        if pd.isna(pg):
-            continue
-
-        for s in shared_samples:
-            intest = row.get(f"{s}_intestine", np.nan)
-            serum  = row.get(f"{s}_serum",     0.0)
-
-            if pd.isna(intest) or intest <= 0:
-                continue
-
-            serum_val = 0 if pd.isna(serum) else serum
-            is_trans = (intest > 0) and (serum_val > 0)
-
-            rows.append({
-                "sample": s,
-                "protein_group": pg,
-                "intestine_value": float(intest),
-                "status": STATUS_TRANS if is_trans else STATUS_NON,
-            })
-
-    long_df = pd.DataFrame(rows)
-
-    valid = long_df[long_df["status"] == STATUS_TRANS]["protein_group"].unique()
-    long_df = long_df[long_df["protein_group"].isin(valid)].copy()
-
-    long_df["log10_intestine"] = np.log10(long_df["intestine_value"] + 1)
-    long_df["category"] = long_df["protein_group"].apply(auto_category)
-    long_df = long_df[long_df["category"].notna()].copy()
-    return long_df
-
-def compute_significance_by_group(long_df: pd.DataFrame, out_tsv: str | None = None):
-    rows = []
-    for pg, sub in long_df.groupby("protein_group"):
-        agg = (sub.groupby(["sample", "status"], as_index=False)["log10_intestine"]
-                 .median())
-        pivot = agg.pivot(index="sample", columns="status", values="log10_intestine")
-
-        if not {STATUS_TRANS, STATUS_NON} <= set(pivot.columns):
-            rows.append({"protein_group": pg, "n_paired": 0, "p_raw": np.nan})
-            continue
-
-        paired = pivot.dropna(subset=[STATUS_TRANS, STATUS_NON])
-        if len(paired) < 2:
-            rows.append({"protein_group": pg, "n_paired": len(paired), "p_raw": np.nan})
-            continue
-
-        _, p = wilcoxon(paired[STATUS_TRANS], paired[STATUS_NON], zero_method="wilcox")
-        rows.append({"protein_group": pg, "n_paired": len(paired), "p_raw": p})
-
-    stats_df = pd.DataFrame(rows)
-
-    mask = stats_df["p_raw"].notna()
-    pvals = stats_df.loc[mask, "p_raw"].values
-
-    if len(pvals) > 0:
-        _, p_adj, _, _ = multipletests(pvals, method="fdr_bh")
-        stats_df.loc[mask, "p_adj"] = p_adj
-    else:
-        stats_df["p_adj"] = np.nan
-
-    def p_to_stars(p):
-        if pd.isna(p): return ""
-        if p < 0.0001: return "****"
-        if p < 0.001:  return "***"
-        if p < 0.01:   return "**"
-        if p < 0.05:   return "*"
-        return ""
-
-    stats_df["stars"] = stats_df["p_adj"].apply(p_to_stars)
-
-    if out_tsv:
-        stats_df.to_csv(out_tsv, sep="\t", index=False)
-
-    stats_dict = {
-        row["protein_group"]: {"p_adj": row["p_adj"], "stars": row["stars"], "n_paired": row["n_paired"]}
-        for _, row in stats_df.iterrows()
-    }
-    return stats_df, stats_dict
+def compute_significance_by_group(long_df, out_tsv=None):
+    stats = pd.read_csv(TABLES / "Figure5A_paired_tests.tsv", sep="\t", keep_default_na=False)
+    if out_tsv: stats.to_csv(out_tsv, sep="\t", index=False)
+    return stats, stats.set_index("protein_group").to_dict(orient="index")
 
 def add_category_background(ax, sorted_groups, long_df):
     g = (long_df.drop_duplicates(subset=["protein_group", "category"])
@@ -322,39 +240,11 @@ def plot_box_only(long_df, stats_dict, ax):
     # Category names are already shown as tick labels; omitting this prevents
     # crowding between the boxplot and alluvial subpanel.
     ax.set_xlabel("")
-    ax.set_ylabel("Intestinal abundance (log10)")
+    ax.set_ylabel("Mucosal CDS abundance [log10(1+CPM)]")
 
-def compute_contig_counts(merged_all_scan_names: pd.DataFrame):
-    df = merged_all_scan_names.copy()
-    df["category"] = df["protein_group"].apply(auto_category)
-    df = df[df["category"].notna()]
-
-    all_counts = df["category"].value_counts().reindex(CATEGORY_ORDER, fill_value=0)
-
-    serum_cols = [c for c in df.columns if c.endswith("_serum")]
-    intestine_cols = [c for c in df.columns if c.endswith("_intestine")]
-
-    serum_samples = sorted({c.split("_")[0] for c in serum_cols})
-    intestine_samples = sorted({c.split("_")[0] for c in intestine_cols})
-    shared_samples = sorted(set(serum_samples) & set(intestine_samples))
-
-    trans_flags = []
-    for _, row in df.iterrows():
-        is_trans = False
-        for s in shared_samples:
-            intest = row.get(f"{s}_intestine", np.nan)
-            serum  = row.get(f"{s}_serum",     np.nan)
-            if (not pd.isna(intest)) and intest > 0 and (not pd.isna(serum)) and serum > 0:
-                is_trans = True
-                break
-        trans_flags.append(is_trans)
-
-    df["is_translocated"] = trans_flags
-
-    trans_counts = (df[df["is_translocated"]]["category"]
-                    .value_counts()
-                    .reindex(CATEGORY_ORDER, fill_value=0))
-    return all_counts, trans_counts
+def compute_contig_counts(merged_all_scan_names=None):
+    counts = pd.read_csv(TABLES / "Figure5A_alluvial_counts.tsv", sep="\t").set_index("category").reindex(CATEGORY_ORDER)
+    return counts.mucosa_supported_CDS, counts.CDS_on_codetected_parents
 
 def plot_horizontal_alluvial(all_counts, trans_counts, ax):
     cats = all_counts.index.tolist()
@@ -372,7 +262,7 @@ def plot_horizontal_alluvial(all_counts, trans_counts, ax):
     all_left, all_right = build_edges(all_vals)
     trans_left, trans_right = build_edges(trans_vals)
     max_range = max(all_right) if len(all_right) else 1
-    min_label_width = max(50, 0.04 * max_range)
+    min_label_width = max(5, 0.04 * max_range)
 
     y_all, y_trans = 1.0, 0.0
     bar_h = 0.30
@@ -403,8 +293,8 @@ def plot_horizontal_alluvial(all_counts, trans_counts, ax):
 
     ax.set_xlim(-max_range*0.02, max_range*1.02)
     ax.set_yticks([y_all, y_trans])
-    ax.set_yticklabels(["All contigs", "Translocated contigs"])
-    ax.set_xlabel("Number of contigs")
+    ax.set_yticklabels(["Mucosa-supported CDSs", "CDSs on co-detected vOTUs"])
+    ax.set_xlabel("Number of unique CDSs")
 
     for spine in ["top", "right"]:
         ax.spines[spine].set_visible(False)
@@ -435,6 +325,8 @@ def render_panel_A(merged_all_scan_names: pd.DataFrame, out_png="panel_A.png", d
     fig.subplots_adjust(bottom=0.13)
 
     fig.savefig(out_png, dpi=dpi, bbox_inches="tight", pad_inches=0.06)
+    fig.savefig(str(Path(out_png).with_suffix(".pdf")), bbox_inches="tight", pad_inches=0.06)
+    fig.savefig(str(Path(out_png).with_suffix(".svg")), bbox_inches="tight", pad_inches=0.06)
     plt.close(fig)
     return out_png
 
@@ -485,32 +377,10 @@ def render_panel_B(transcytosed_integrated_egg: pd.DataFrame,
                    legend_fs=12, legend_title_fs=13,
                    # requested: rotate y tick labels
                    ytick_rotation=0):
-    df = transcytosed_integrated_egg.copy()
-
-    sample_cols = [c for c in df.columns if c.endswith("_serum") or c.endswith("_intestine")]
-    df[sample_cols] = df[sample_cols].apply(pd.to_numeric, errors="coerce").fillna(0)
-    df = df[df[sample_cols].sum(axis=1) > 0]
-
-    def extract_real_kegg(ks):
-        if pd.isna(ks): return []
-        parts = [p.strip() for p in str(ks).split(",")]
-        return [p for p in parts if p.startswith("ko") and len(p) == 7]
-
-    df["KEGG_list"] = df["KEGG_Pathway"].apply(extract_real_kegg)
-    df = df[df["KEGG_list"].str.len() > 0]
-    df_exp = df.explode("KEGG_list").rename(columns={"KEGG_list": "KEGG_pathway"})
-
-    df_exp["total_abundance"] = df_exp[sample_cols].sum(axis=1)
-    df_exp = df_exp[df_exp["ictv_family"].notna() & df_exp["COG_category"].notna() & df_exp["host_phylum"].notna()]
-
-    mat = df_exp.pivot_table(
-        index="KEGG_pathway",
-        columns="ictv_family",
-        values="total_abundance",
-        aggfunc="sum",
-        fill_value=0
-    )
-
+    mat = pd.read_csv(TABLES / "Figure5B_mean_CPM.tsv", sep="\t", index_col=0)
+    selection = pd.read_csv(TABLES / "Figure5B_pathway_display_selection.tsv", sep="\t")
+    mat = mat.loc[selection.loc[selection.displayed, "KEGG_pathway"]]
+    df_exp = pd.read_csv(TABLES / "Figure5B_CDS_pathway_membership.tsv", sep="\t")
     # Row colors: modal COG per KEGG
     cog_map = (df_exp.groupby("KEGG_pathway")["COG_category"]
                .agg(lambda x: x.dropna().mode().iloc[0])
@@ -523,7 +393,7 @@ def render_panel_B(transcytosed_integrated_egg: pd.DataFrame,
     row_colors = cog_series.map(cog_color_map)
 
     # Col colors: modal host phylum per family
-    host_map = df_exp.groupby("ictv_family")["host_phylum"].agg(lambda x: x.dropna().mode().iloc[0])
+    host_map = pd.read_csv(TABLES / "Figure5B_column_metadata.tsv", sep="\t").set_index("ictv_family").host_phylum
     host_series = host_map.reindex(mat.columns)
 
     unique_hosts = pd.Index(host_series.dropna().unique()).tolist()
@@ -535,7 +405,7 @@ def render_panel_B(transcytosed_integrated_egg: pd.DataFrame,
         sd = row.std()
         return (row - row.mean()) / sd if sd != 0 else np.zeros_like(row)
 
-    zmat = mat.apply(safe_z, axis=1)
+    zmat = pd.read_csv(TABLES / "Figure5B_row_zscore.tsv", sep="\t", index_col=0).loc[mat.index, mat.columns]
 
     n_rows, n_cols = zmat.shape
     heat_w = max(6.0, n_cols * cell_w)
@@ -624,8 +494,11 @@ def render_panel_B(transcytosed_integrated_egg: pd.DataFrame,
     g.fig.add_artist(leg1)
     g.fig.add_artist(leg2)
 
+    g.ax_cbar.set_title("Row z", fontsize=11)
     # No suptitle (requested)
     g.fig.savefig(out_png, dpi=dpi, bbox_inches="tight", pad_inches=0.06)
+    g.fig.savefig(str(Path(out_png).with_suffix(".pdf")), bbox_inches="tight", pad_inches=0.06)
+    g.fig.savefig(str(Path(out_png).with_suffix(".svg")), bbox_inches="tight", pad_inches=0.06)
     plt.close(g.fig)
     return out_png
 
@@ -658,7 +531,7 @@ def render_panel_C_donuts(defense_csv: pd.DataFrame,
 
     # ---- DefenseFinder: contig counts per type/activity (deduplicate replicon × type)
     df_def = defense_csv.copy()
-    df_def = df_def.drop_duplicates(subset=["replicon", "type"])
+    df_def = df_def.drop_duplicates(subset=["replicon", "sys_id"])
 
     contig_counts = (
         df_def.groupby(["type", "activity"])
@@ -707,7 +580,7 @@ def render_panel_C_donuts(defense_csv: pd.DataFrame,
         at.set_color("black")
         at.set_fontweight("bold")
         at.set_path_effects([pe.withStroke(linewidth=2, foreground="white")])
-    ax_a.set_title("1. Defense vs Antidefense", fontweight="bold", fontsize=14)
+    ax_a.set_title("1. Candidate defense loci", fontweight="bold", fontsize=14)
 
     # Panel 2: Top defense system types (aggregate to ONE slice per type)
     type_totals = (contig_counts.groupby("type", as_index=False)["contigs_count"].sum()
@@ -758,7 +631,7 @@ def render_panel_C_donuts(defense_csv: pd.DataFrame,
         at.set_color("black")
         at.set_fontweight("bold")
         at.set_path_effects([pe.withStroke(linewidth=2, foreground="white")])
-    ax_b.set_title("2. Defense system types", fontweight="bold", fontsize=14)
+    ax_b.set_title("2. Candidate system types", fontweight="bold", fontsize=14)
 
     # Panel 3: Top AMR subclasses with leader lines
     top_amr = amr_counts.head(top_amr_n)
@@ -784,7 +657,7 @@ def render_panel_C_donuts(defense_csv: pd.DataFrame,
             ang = (wedge.theta2 + wedge.theta1) / 2
             x = 0.75 * np.cos(np.radians(ang))
             y = 0.75 * np.sin(np.radians(ang))
-            ax_c.text(x, y, f"{pct:.1f}%\n(n={int(val)})",
+            ax_c.text(x, y, f"{pct:.1f}%\n(n={int(val)})" if pct >= 15 else f"{int(val)}",
                       ha="center", va="center",
                       fontsize=12, fontweight="bold", color="black",
                       path_effects=[pe.withStroke(linewidth=2, foreground="white")])
@@ -847,10 +720,12 @@ def render_panel_C_donuts(defense_csv: pd.DataFrame,
         if ann.arrow_patch is not None:
             ann.arrow_patch.set_zorder(1)
 
-    ax_c.set_title("3. AMR gene subclasses", fontweight="bold", fontsize=14)
+    ax_c.set_title("3. Candidate AMR call subclasses", fontweight="bold", fontsize=14, pad=34)
 
     fig.tight_layout(w_pad=3)
     fig.savefig(out_png, dpi=dpi, bbox_inches="tight", pad_inches=0.06)
+    fig.savefig(str(Path(out_png).with_suffix(".pdf")), bbox_inches="tight", pad_inches=0.06)
+    fig.savefig(str(Path(out_png).with_suffix(".svg")), bbox_inches="tight", pad_inches=0.06)
     plt.close(fig)
     return out_png
 
@@ -972,46 +847,18 @@ def save_panel_as_letter_pdf(panel_png, out_pdf="panel_letter.pdf",
 
 if __name__ == "__main__":
     OUT_DIR.mkdir(parents=True, exist_ok=True)
+    np.random.seed(7)
     set_pub_style(base_font=13)
-
-    # ---- REQUIRED DATAFRAMES ----
-    merged_all_scan_names = pd.read_csv(MERGED_ALL_SCAN_NAMES_PATH, sep="\t", low_memory=False)
-    transcytosed_integrated_egg = pd.read_csv(TRANSCYTOSED_INTEGRATED_EGG_PATH, sep="\t", low_memory=False)
-
-    defense_csv = load_defensefinder(DEFENSE_PATH)
-
-    # ---- Render panels ----
-    panelA = render_panel_A(merged_all_scan_names, out_png=out_path("panel_A.png"), dpi=700)
-
-    # Panel B: call YOUR existing render_panel_B(...) here
-    # Example:
-    # panelB = render_panel_B(transcytosed_integrated_egg, out_png="panel_B.png", dpi=700, ...)
-    # ---------------------------------------------------------
-    panelB = render_panel_B(transcytosed_integrated_egg, out_png=out_path("panel_B.png"), dpi=700)
-
-    # Panel C: donut triptych
-    panelC = render_panel_C_donuts(defense_csv, transcytosed_integrated_egg,
-                                   out_png=out_path("panel_C.png"), dpi=700,
-                                   top_types_n=8, top_amr_n=6)
-
-    # ---- Assemble final vertical multipanel ----
-    out_png, out_pdf, out_tiff = assemble_ABC_panel_vertical_PIL(
-        panelA, panelB, panelC,
-        out_prefix=out_path("Figure_5_panel2_font_enlarged"),
-        inner_w=6000,
-        b_width_frac=0.80,  # wider B improves letter-page readability
-        c_width_frac=1.00,  # use full width so Panel C text remains legible
-        vgap=170,
-        dpi_out=600
-    )
-    save_panel_as_letter_pdf(
-        out_png,
-        out_pdf=out_path("Figure_5_panel2_font_enlarged_letter.pdf"),
-        orientation="portrait",
-        margins_in=(0.25, 0.25, 0.25, 0.25),
-        dpi=600
-    )
-    print("Saved:")
-    print(" -", out_png)
-    print(" -", out_pdf)
-    print(" -", out_tiff)
+    a = render_panel_A(None, out_png=out_path("panel_A.png"), dpi=600)
+    b = render_panel_B(None, out_png=out_path("panel_B.png"), dpi=600)
+    defense = pd.read_csv(TABLES / "Figure5C_defense_loci.tsv", sep="\t")
+    amr = pd.read_csv(TABLES / "Figure5C_AMR_source_calls.tsv", sep="\t")
+    c = render_panel_C_donuts(defense, amr, out_png=out_path("panel_C.png"), dpi=600)
+    png, pdf, tiff = assemble_ABC_panel_vertical_PIL(a, b, c,
+        out_prefix=str(REVIEW_ROOT / "figures/Figure_5"), inner_w=6000,
+        b_width_frac=.80, c_width_frac=1.0, vgap=170, dpi_out=600)
+    import sys
+    sys.path.insert(0, str(SCRIPT_DIR.parent))
+    from export_figure5 import finish_exports
+    finish_exports(REVIEW_ROOT, [a, b, c])
+    print("Figure 5 rendered from validated tables.")

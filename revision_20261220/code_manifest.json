@@ -1,0 +1,134 @@
+{
+  "files": [
+    {
+      "path": "revision_20261220/Spectrum02548-26_analysis/approved_figures/figure6/source_code/originals/notebook_cell_113.py",
+      "sha256": "6c360711be7bba695deaabb36e70265c61f49433d9662ce15ee2a4146a333e33"
+    },
+    {
+      "path": "revision_20261220/Spectrum02548-26_analysis/approved_figures/figure6/source_code/prepare_adjusted_data.py",
+      "sha256": "06fc0b4634f8edffd95c0ecb1ce11e504496c43c525bbfd3cd171af400c70dbe"
+    },
+    {
+      "path": "revision_20261220/Spectrum02548-26_analysis/approved_figures/figure6/source_code/validate_conditional_models.py",
+      "sha256": "d203c6a072286129dc324f75aff9f3c3b969ce39a28046a4516306c7ee12fec2"
+    },
+    {
+      "path": "revision_20261220/Spectrum02548-26_analysis/source_code/prepare_detection_tables.py",
+      "sha256": "1762d5535d5eea106d9829b690aa490761e3cff449f44120fc1d64606c13ecdb"
+    },
+    {
+      "path": "revision_20261220/Spectrum02548-26_analysis/source_code/trimmed_rarefaction.py",
+      "sha256": "06abc9dbc44c97cc23786ea2036d8077bbe5b81f4bceb90896dfe5beb242d631"
+    },
+    {
+      "path": "revision_20261220/Spectrum02548-26_analysis/upstream_phagescan/old_vs_new/source_code/compare_calls.py",
+      "sha256": "e9d5e19360808779076f0317b0018dd35ef70604a7ef08fd7c5647d3c92871ac"
+    },
+    {
+      "path": "revision_20261220/Spectrum02548-26_analysis/upstream_phagescan/scripts/build_review.py",
+      "sha256": "9a72eb46df4dd5b0ee6c4123b6cd908039c15837e39a460577db7ca1232baeaf"
+    },
+    {
+      "path": "revision_20261220/Spectrum02548-26_analysis/upstream_phagescan/scripts/prepare_inputs.py",
+      "sha256": "163b641f1d6fb4f75f87b670bea00f37e5a7ff2941c84cab12be4d94d8d773b0"
+    },
+    {
+      "path": "revision_20261220/Spectrum02548-26_analysis/upstream_phagescan/scripts/process_reads.py",
+      "sha256": "148872ed958f59db2f54a5031e1b782d7c479afacdb233780dc51e161b18344a"
+    },
+    {
+      "path": "revision_20261220/Spectrum02548-26_analysis/upstream_phagescan/scripts/validate_review.py",
+      "sha256": "f44f25f77984c35435152727ed446f0a4963abe87289eae5332f136db74da738"
+    },
+    {
+      "path": "revision_20261220/data_validation_revision/source_code/prepare_figure5.py",
+      "sha256": "7b4ff7560054f2f1108452a2ecc81625e947cf29a894f89581beab90f6ccbe1f"
+    },
+    {
+      "path": "revision_20261220/data_validation_revision/source_code/prepare_figure6_sensitivity.py",
+      "sha256": "9d6400453ed931dfbe9cf7d7835a4caef0546b8b0958239e511b3c9536aca0a4"
+    },
+    {
+      "path": "revision_20261220/data_validation_revision/source_code/prepare_figure7.py",
+      "sha256": "95dd69f804d159c69d5a437a48b444846b612d723e0804273e08675a26232b9b"
+    },
+    {
+      "path": "revision_20261220/data_validation_revision/source_code/sequence_helpers.py",
+      "sha256": "9c1fbf07d36239d74577a2a15b6a376a4852f575b2a9e218eccea96ab08bd0e2"
+    },
+    {
+      "path": "revision_20261220/data_validation_revision/source_code/validate_figure5.py",
+      "sha256": "58ee40ba41a0cb7912a438717d83555ccdf1670610fbd86c6cc0ec59bb097857"
+    },
+    {
+      "path": "revision_20261220/figure_revision/source_code/approved_figures_20261220.py",
+      "sha256": "556425967b6bdb6718d944578abcc221614522c17a1a49451e846446e98fff82"
+    },
+    {
+      "path": "revision_20261220/figure_revision/source_code/build_figures.py",
+      "sha256": "d20edef044dbf1b2ea61a4d2d363f4dd8927551d80c23316e07c4456c608144f"
+    },
+    {
+      "path": "revision_20261220/figure_revision/source_code/figure5_adapted.py",
+      "sha256": "98de1c280b3d1e4e055a0d5d93fdbb1e116151401bb3fb0eac997663862be3d6"
+    },
+    {
+      "path": "revision_20261220/figure_revision/source_code/figure6_adapted.py",
+      "sha256": "52e600213c441045fc154b08c6321953a052666367c4127a5d1a29f8211622e9"
+    },
+    {
+      "path": "revision_20261220/figure_revision/source_code/figure_common.py",
+      "sha256": "b69135d07f9297b5931aa75f7cf3f739f0b79ba148584879d37d61666430ce04"
+    },
+    {
+      "path": "revision_20261220/figure_revision/source_code/main_figures.py",
+      "sha256": "b48035c0dae047f48259079688fa7de807fda8e1d90e89bb01052dc6758c8fe3"
+    },
+    {
+      "path": "revision_20261220/figure_revision/source_code/originals/artwork.py",
+      "sha256": "4561d106f0dd30b744a35c5001f4d57d0081693ae4e9a3d67592ecdc13586dd4"
+    },
+    {
+      "path": "revision_20261220/figure_revision/source_code/originals/before_packaging_build_figures.py",
+      "sha256": "90d07f4cfe4b486822502b4224410f17a938c2a45b57551d3155db6c61636ea3"
+    },
+    {
+      "path": "revision_20261220/figure_revision/source_code/originals/control_figures.py",
+      "sha256": "73e25af58787f3e9500d24f9b315989280131660f6436b83903b4923728eaf31"
+    },
+    {
+      "path": "revision_20261220/figure_revision/source_code/originals/export_figure5.py",
+      "sha256": "1152f0570a1628f4635b2021a23bf46f3dfa9c1133eff165953679521adc77ae"
+    },
+    {
+      "path": "revision_20261220/figure_revision/source_code/originals/figure5.py",
+      "sha256": "c3671fdd4a17cb42e7a7526e93675a8087cdb1ab996e2c59111a9a0ee4dfd82b"
+    },
+    {
+      "path": "revision_20261220/figure_revision/source_code/originals/figure6.py",
+      "sha256": "1560522a890ba711e36b783d769d63a1d803066ebfd5188012d36c26d68ede20"
+    },
+    {
+      "path": "revision_20261220/figure_revision/source_code/originals/figure7.py",
+      "sha256": "9c1fbf07d36239d74577a2a15b6a376a4852f575b2a9e218eccea96ab08bd0e2"
+    },
+    {
+      "path": "revision_20261220/figure_revision/source_code/originals/render_sensitivity.py",
+      "sha256": "5e517c8f0a8311973f360533e6585766dcbe1a441fa03aa7229b12f132e31756"
+    },
+    {
+      "path": "revision_20261220/figure_revision/source_code/originals/supplement_S11.py",
+      "sha256": "00f904a878649fe6a98e110766b2b31e3d4906c2a14c41eb648bba40becc8fe8"
+    },
+    {
+      "path": "revision_20261220/figure_revision/source_code/production_figures.py",
+      "sha256": "b4d7dc89aaf8e28721f80de319ea1c6a350d5691f427be3b2abf045edbbbf714"
+    },
+    {
+      "path": "revision_20261220/figure_revision/source_code/supplementary_figures.py",
+      "sha256": "39a06db625bec06f68141111328a4c0bedd1c51cb1f220ba5caf111d0a6fbd58"
+    }
+  ],
+  "scientific_models_changed": false,
+  "changes": "Removed superseded figure/document exports; added isolated input/output wrapper."
+}
